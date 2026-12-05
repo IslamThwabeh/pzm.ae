@@ -45,7 +45,8 @@ def parse_sections(text):
 
 
 def split_price(raw):
-    match = re.search(r"(?i)\b(\d+)\s*aed\b", raw)
+    # Owner lists occasionally truncate AED to AE (for example, 2850AE).
+    match = re.search(r"(?i)\b(\d+)\s*aed?\b", raw)
     if not match:
         return raw, None
     price = int(match.group(1))
