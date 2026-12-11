@@ -4,6 +4,7 @@ from urllib.parse import quote
 import re
 import argparse
 import xml.etree.ElementTree as ET
+from catalogue_images import select_image, image_markup, feed_image
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description="Update bilingual inventory and merchant feed from an owner stock list.")
@@ -20,11 +21,6 @@ except (ValueError, TypeError):
 SOURCE = args.source
 WA = "https://wa.me/971528026677"
 SITE = "https://pzm.ae"
-IPHONE_IMG = "/assets/v20260624/images/buy_iphone/iPhone_17_Pro_Max_all_colors-55c7582f.webp"
-USED_IMG = "/assets/v20260624/images/buy_used/used_iphone_16_pro_max_main-d1d40f10.webp"
-SAMSUNG_IMG = "/assets/v20260624/images/brand_new/samsung_a56_5g-8aaa14ce.webp"
-SWITCH_IMG = "/assets/v20260624/images/brand_new/nintendo_switch-a346ee08.webp"
-IPHONE18_IMG = "/images/buy_iphone/iphone-18-pro-finishes.jpg"
 
 
 def parse_sections(text):
@@ -36,7 +32,7 @@ def parse_sections(text):
             continue
         if line.startswith("*****"):
             current = line.strip("* ").strip()
-            if current == "Brand New IPHones & I PAD":
+            if current in ("Brand New IPHones & I PAD", "Brand New IPHones & IPAD"):
                 current = "Brand New IPHones"
             sections[current] = []
         elif current:
@@ -110,16 +106,8 @@ def brand_for(name):
 
 
 def image_for(name, new=False):
-    low = name.lower()
-    if "iphone" in low or "ipad" in low or "apple" in low or "airpod" in low:
-        return IPHONE_IMG
-    if "samsung" in low:
-        return SAMSUNG_IMG
-    if "nintendo" in low:
-        return SWITCH_IMG
-    if low.startswith("nvidia geforce"):
-        return "/images/home/2026-10-24/custom-pc-480.webp"
-    return USED_IMG
+    asset, _ = select_image(name)
+    return asset["path"] if asset else None
 
 
 def item(name, price=None, condition="pre-owned", image=None, href="/services/buy-used.html"):
@@ -145,10 +133,12 @@ def card(product, lang="en"):
     href = f"{WA}?text={quote(msg)}"
     price_class = ' class="item-price enquiry-price"' if not priced else ' class="item-price"'
     hint = "اضغط للاستفسار عبر واتساب" if lang == "ar" else "Tap to enquire on WhatsApp"
+    photo, image_note = image_markup(name, product["condition"], lang)
+    note_line = f"\n                        {image_note}" if image_note else ""
     return f'''                <a class="inventory-item" href="{href}" target="_blank" rel="noopener noreferrer">
-                    <img src="{product["image"]}" alt="{escape(name, quote=True)}" class="item-thumb" width="64" height="64" loading="lazy">
+                    {photo}
                     <div class="item-info">
-                        <span class="item-name">{escape(name)}</span>
+                        <span class="item-name">{escape(name)}</span>{note_line}
                         <span class="item-whatsapp-hint">{hint}</span>
                     </div>
                     <span{price_class}>{price_text}</span>
@@ -195,7 +185,6 @@ for raw in sections["Brand New IPHones"]:
     if re.match(r"(?i)^iPhone 18\b", product["name"]):
         # Owner policy: these models remain enquiry-only until stable prices are approved.
         product["price"] = None
-        product["image"] = IPHONE18_IMG
     brand_iphones.append(product)
 brand_samsung = [normalize_item(x, "new", "/services/brand-new.html") for x in sections["Brand New Samsung"]]
 brand_gaming = [normalize_item(x, "new", "/services/brand-new.html") for x in sections["GAMING CONSOLE Brand New"]]
@@ -213,8 +202,6 @@ used_groups = {
     "monitors": [normalize_item(x, "used", "/services/buy-used.html") for x in sections["Preowned MONITOR"]],
     "all-in-one": [normalize_item(x, "used", "/services/buy-used.html") for x in sections["All in One PC"]],
 }
-for product in used_groups["laptops"]:
-    product["image"] = "/assets/v20260822/images/buy_used/used_laptops_collection_main-513c937d.webp"
 
 brand_groups = {
     "iphone": brand_iphones,
@@ -250,7 +237,8 @@ for rel in ("services/buy-used.html", "ar/services/buy-used.html"):
         source = replace_section(source, section_id, "\n".join(card(p, "ar" if rel.startswith("ar/") else "en") for p in products))
     path.write_text(source, encoding="utf-8", newline="\n")
 
-feed_products = [p for group in (*brand_groups.values(), *used_groups.values()) for p in group if p["price"] is not None]
+priced_products = [p for group in (*brand_groups.values(), *used_groups.values()) for p in group if p["price"] is not None]
+feed_products = [p for p in priced_products if feed_image(p["name"])]
 
 ET.register_namespace("g", "http://base.google.com/ns/1.0")
 rss = ET.Element("rss", {"version": "2.0"})
@@ -263,15 +251,21 @@ def slugify(value):
     value = re.sub(r"[^a-z0-9]+", "-", value.lower())
     return value.strip("-")[:80]
 
-for idx, p in enumerate(feed_products, 1):
+for idx, p in enumerate(priced_products, 1):
+    # Image eligibility must not renumber the remaining inventory's offer IDs.
+    if not feed_image(p["name"]):
+        continue
     node = ET.SubElement(channel, "item")
     cond = "new" if p["condition"] == "new" else "used"
     prefix = "Brand-new" if cond == "new" else "Pre-owned"
     ET.SubElement(node, "{http://base.google.com/ns/1.0}id").text = f"{slugify(p['name'])}-{idx}-{cond}"
     ET.SubElement(node, "{http://base.google.com/ns/1.0}title").text = p["name"]
-    ET.SubElement(node, "{http://base.google.com/ns/1.0}description").text = f"{prefix} {p['name']} available from our Al Barsha store. Confirm current stock before visiting."
+    description = f"{prefix} {p['name']} available from our Al Barsha store. Confirm current stock before visiting."
+    if cond == "used":
+        description += " Catalogue reference image shows the model when new, not the actual pre-owned unit."
+    ET.SubElement(node, "{http://base.google.com/ns/1.0}description").text = description
     ET.SubElement(node, "{http://base.google.com/ns/1.0}link").text = SITE + p["href"]
-    image = p["image"] if p["image"].startswith("http") else SITE + p["image"]
+    image = SITE + feed_image(p["name"])
     ET.SubElement(node, "{http://base.google.com/ns/1.0}image_link").text = image
     ET.SubElement(node, "{http://base.google.com/ns/1.0}availability").text = "in_stock"
     ET.SubElement(node, "{http://base.google.com/ns/1.0}price").text = f"{p['price']:.2f} AED"

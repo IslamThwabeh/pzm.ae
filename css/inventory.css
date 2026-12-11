@@ -134,26 +134,21 @@ a.inventory-item {
 
 /* Product thumbnail */
 .item-thumb {
-    width: 0;
-    height: 0 !important;
-    min-width: 0;
-    opacity: 0;
+    width: 96px;
+    height: 112px !important;
+    min-width: 96px;
+    opacity: 1;
     overflow: hidden;
     border-radius: 10px;
     object-fit: contain;
     background: rgba(241, 245, 249, 0.8);
     flex-shrink: 0;
     display: inline-block !important;
-    transition: width 0.3s ease, height 0.3s ease, opacity 0.25s ease, padding 0.3s ease;
-    padding: 0;
+    padding: 4px;
 }
 
 a.inventory-item:hover .item-thumb {
-    width: 100px;
-    height: 100px !important;
-    min-width: 100px;
     opacity: 1;
-    padding: 4px;
 }
 
 a.inventory-item:last-child {
@@ -168,6 +163,35 @@ a.inventory-item:hover {
 .item-info {
     flex: 1;
     min-width: 0;
+}
+
+.item-image-note {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #535c62;
+}
+
+.item-photo-pending {
+    flex: 0 0 96px;
+    padding: 10px 6px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #535c62;
+}
+
+.inventory-image-disclosure {
+    width: min(1100px, calc(100% - 32px));
+    margin: 0 auto 20px;
+    padding: 14px 16px;
+    background: #f2f7f4;
+    border-inline-start: 3px solid #087e66;
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #303b35;
 }
 
 .item-name {
@@ -376,9 +400,9 @@ a.inventory-item:hover .item-whatsapp-hint {
     }
 
     .item-thumb {
-        width: 48px;
-        height: 48px !important;
-        min-width: 48px;
+        width: 64px;
+        height: 80px !important;
+        min-width: 64px;
         opacity: 1;
         padding: 2px;
     }
@@ -388,12 +412,22 @@ a.inventory-item:hover .item-whatsapp-hint {
 @media (max-width: 480px) {
     .inventory-hero h1 { font-size: 1.8rem; }
     .inventory-hero p { font-size: 1rem; }
-    a.inventory-item { padding: 14px 16px; }
-    .item-thumb {
-        width: 40px;
-        height: 40px !important;
-        min-width: 40px;
+    a.inventory-item {
+        display: grid;
+        grid-template-columns: 64px minmax(0, 1fr);
+        align-items: start;
+        gap: 8px 12px;
+        padding: 14px 16px;
     }
+    .item-thumb {
+        width: 64px;
+        height: 80px !important;
+        min-width: 64px;
+    }
+    .item-thumb, .item-photo-pending { grid-column: 1; grid-row: 1 / 3; }
+    .item-photo-pending { padding: 10px 0; }
+    .item-info, .item-price { grid-column: 2; }
+    .item-price { text-align: start; }
 
     .item-price-group {
         gap: 3px;

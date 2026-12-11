@@ -7,6 +7,7 @@ from urllib.parse import urlparse, parse_qs, unquote
 import json
 import re
 import xml.etree.ElementTree as ET
+from catalogue_images import feed_image
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = [
@@ -129,7 +130,7 @@ for kind in ('brand-new', 'buy-used'):
 
 feed = ET.parse(ROOT / 'product-feed.xml')
 items = feed.findall('.//item')
-assert len(items) == 96
+assert items, 'Merchant feed is unexpectedly empty'
 google = {'g': 'http://base.google.com/ns/1.0'}
 iphone = [item for item in items if item.find('g:title', google).text.startswith('iPhone 18')]
 assert not iphone, 'Enquiry-only iPhone 18 models must not publish fixed merchant prices'
@@ -142,11 +143,11 @@ for kind, condition in [('brand-new', 'new'), ('buy-used', 'used')]:
     for card in re.findall(r'<a class="inventory-item"[\s\S]*?</a>', source):
         name = re.search(r'<span class="item-name">(.*?)</span>', card)[1]
         price = re.search(r'<span class="item-price(?: enquiry-price)?">(.*?)</span>', card)[1]
-        if price.endswith(' AED'):
+        if price.endswith(' AED') and feed_image(unescape(name)):
             website_offers.append((unescape(name), f"{int(price[:-4].replace(',', '')):.2f} AED", condition))
 feed_offers = [(node.find('g:title', google).text, node.find('g:price', google).text,
                 node.find('g:condition', google).text) for node in items]
-assert Counter(website_offers) == Counter(feed_offers), 'Merchant feed differs from priced website inventory'
+assert Counter(website_offers) == Counter(feed_offers), 'Merchant feed differs from priced website listings with confirmed model/colour images'
 for language in ('', 'ar/'):
     source = (ROOT / language / 'services/brand-new.html').read_text(encoding='utf-8')
     for item in re.findall(r'<a class="inventory-item"[\s\S]*?</a>', source):
@@ -175,4 +176,4 @@ homepage = (ROOT / 'index.html').read_text(encoding='utf-8')
 for script in ('navbar', 'contact-loader'):
     deployed = re.search(r'<script[^>]*src="([^"]*/js/' + script + r'(?:-[0-9a-f]{8})?\.js)"', homepage)[1]
     assert (ROOT / f'js/{script}.js').read_bytes() == local_target(deployed, ROOT / 'index.html').read_bytes()
-print('PASS: inventory parity (104 website listings, 96 merchant items), enquiry-only iPhone 18, channel links, assets, redirects, and', len(locations), 'sitemap targets')
+print('PASS: inventory parity (104 website listings,', len(items), 'merchant items with confirmed images), enquiry-only iPhone 18, channel links, assets, redirects, and', len(locations), 'sitemap targets')

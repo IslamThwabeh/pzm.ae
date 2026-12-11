@@ -1,0 +1,1104 @@
+{
+  "reviewed_on": "2026-12-11",
+  "copyright_status": "Manufacturer copyright retained. Public availability is not a licence. Commercial reuse permission has not been independently verified.",
+  "rights_sources": [
+    "https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html",
+    "https://www.samsung.com/ae/info/legal/"
+  ],
+  "assets": [
+    {
+      "key": "iphone-18-pro-max-burgundy",
+      "model": "iphone-18-pro-max",
+      "color": "burgundy",
+      "source_page": "https://www.apple.com/ae/shop/buy-iphone/iphone-18-pro",
+      "source_image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-max-finish-select-burgundy-202609?wid=940&hei=1112&fmt=png-alpha&.v=UmkydCsrWUVqOXF2VEM2dzB6cklhWUQ2cmRnWCtSNmVDd2t4cWxWSnIvNUx6WCtoaUlSYjRxQWg5OHYwMGU3Y0V3S0grNWRDVTNuaVhuc2dPbTQ4Q0V1RGVGY05iMGVCVXhlTE1BQUZjMDAxTm1nZUsxSHRZRDZzS3RtMVpRd0Q",
+      "manufacturer": "Apple",
+      "original_sha256": "ac0ace72d7c6dbee26eb2a328d6979118c6f2d107fffc47bf6b6169120686e88",
+      "original_dimensions": [
+        940,
+        1112
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-18-pro-max-burgundy.webp",
+      "dimensions": [
+        845,
+        1000
+      ],
+      "sha256": "71935d38e3843e3500e4e0e7fe730fd030ea9f2326712474b9af5355fcfd58da",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-18-pro-burgundy",
+      "model": "iphone-18-pro",
+      "color": "burgundy",
+      "source_page": "https://www.apple.com/ae/shop/buy-iphone/iphone-18-pro",
+      "source_image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-burgundy-202609?wid=940&hei=1112&fmt=png-alpha&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCVmtqbnQyNWMvcld5Yy9DTnQyVUlQYWlwUGhxdXZuRTRGejlubW1oYWpjbUJ2MUJtQ2VhYWlBc1UxbHhMSzFTQjhlcC9qYU9xUXZmS1NmbGxtTVBCNVAvWncyUEszSEVwdS9nWVBDSFpPZmY",
+      "manufacturer": "Apple",
+      "original_sha256": "d89d9d822f280d77cee8de49654d2c5b041c35dcb4cf842632478ffd3f9c0163",
+      "original_dimensions": [
+        940,
+        1112
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-18-pro-burgundy.webp",
+      "dimensions": [
+        845,
+        1000
+      ],
+      "sha256": "6e66a36223e2396478bfe5bd49e4ae0289ee26bff5cf6538e44bbfcac1430a79",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-18-pro-black",
+      "model": "iphone-18-pro",
+      "color": "black",
+      "source_page": "https://www.apple.com/ae/shop/buy-iphone/iphone-18-pro",
+      "source_image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-black-202609?wid=940&hei=1112&fmt=png-alpha&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCWEQvUEQ2K0RlZDNJelh6T1hiakdBdytYcDJJakhmeWdzWGE3eWZweldlbU01ZlZDa0xRSGNsZGN2cGtrRCtsV0tMSEdWSm02WG9JS0VxaEpJQnZwSFF4aU04bVBaVGpXenUzcE1tZ0JTTWk",
+      "manufacturer": "Apple",
+      "original_sha256": "1beddf16a23bd78bd8bbe2b583d0ff399bf78f0a3de4deb6570d94213e832c95",
+      "original_dimensions": [
+        940,
+        1112
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-18-pro-black.webp",
+      "dimensions": [
+        845,
+        1000
+      ],
+      "sha256": "8aae0b0ba38e3dfb549e2bb3c6459bf193af90df69e6b6f9021d0ed43146fdfb",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-18-pro-silver",
+      "model": "iphone-18-pro",
+      "color": "silver",
+      "source_page": "https://www.apple.com/ae/shop/buy-iphone/iphone-18-pro",
+      "source_image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-silver-202609?wid=940&hei=1112&fmt=png-alpha&.v=ODB3TEdtbk8ybkd3clM3dWVML3VCVGJOdEdsYjE3KzExOGFjT0NXdW5CRXlFVTNWQ2NHZnVQZ1ZHVERRSkREclQ5NVJ4OStiQklybHZqYkJwOUI0UWdxbzNTY3U5ODZDSkhYT1hNS1JHaWNmOVR5UGFsc2xtOXNhVml5ZmhaTkg",
+      "manufacturer": "Apple",
+      "original_sha256": "8b93eb7a7debcee81a847d6dcf98c71022abc313641558db85819f61bec26118",
+      "original_dimensions": [
+        940,
+        1112
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-18-pro-silver.webp",
+      "dimensions": [
+        845,
+        1000
+      ],
+      "sha256": "d48977f6d4f76991ea6d9875f4ac32bfd4998f8bf8f2f59e34399cf97c3e91bd",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-17-pro-cosmic-orange",
+      "model": "iphone-17-pro",
+      "color": "cosmic-orange",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_pro_cosmic_orange__dm1qripnvq82_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "9ddbe9f2a21c270fc2db153c949d0d7b0a4b04472ba86c74fe18db1ddf1ab76e",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-17-pro-cosmic-orange.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "6f1fd55d5e416f63c0a57412d599b8e092a98fecad473fc5d48cc0804ee3b008",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-17-pro-max-cosmic-orange",
+      "model": "iphone-17-pro-max",
+      "color": "cosmic-orange",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_pro_max_cosmic_orange__d7yolstz8cmu_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "00b41a6146964446e0e0c3be591803f124840ddd8a2f76952145bb84530f9313",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-17-pro-max-cosmic-orange.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "2b9e9356d5d21d372df772ec8fdc0f404571052558207c7513d528a7f65743a0",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-17-pro-max-deep-blue",
+      "model": "iphone-17-pro-max",
+      "color": "deep-blue",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_pro_max_deep_blue__frgcd836v866_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "6e293a1923f7496949c07c8b0a658f19de5d218df31aafec3060403db662a8eb",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-17-pro-max-deep-blue.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "721efb8e1cfdb5504fbf8750a066e10b48d877c20f52b73706dc9b416874a58f",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-16-pro-max-black-titanium",
+      "model": "iphone-16-pro-max",
+      "color": "black-titanium",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_max_black_titanium__evlilxt8g2mq_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "59460953756d534bb156a28db3af393b855d85398e73b75506c535a4183e796f",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-16-pro-max-black-titanium.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "9cc99724f18383e70ad2c52e68d200426969286aede1f33db147e7884aaa51e6",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-16-pro-max-desert-titanium",
+      "model": "iphone-16-pro-max",
+      "color": "desert-titanium",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_max_desert_titanium__f8058hcu01ua_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "51b164486225ccbd9d91b04a8d8711eb2074561c3d29c304f687ebcee8c66a4e",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-16-pro-max-desert-titanium.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "2c617bd693efdc9ef9399b6d6fca28e851045d75dd03d1cb9047ffae5e06df21",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-16-pro-white-titanium",
+      "model": "iphone-16-pro",
+      "color": "white-titanium",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_white_titanium__mjfjda73w72q_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "6ba82ae516e019df4461fbc2cf2ca19babc9c75d58cffe5da5f8edc10de3c1ef",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-16-pro-white-titanium.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "d96f5a7063544ac22c78221cbd52a7befcdacaab9c6d8b4957bfc22aee970ec5",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-16-pro-desert-titanium",
+      "model": "iphone-16-pro",
+      "color": "desert-titanium",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_desert_titanium__ftixjyyve6qi_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "d1440d9c9cd28ac8327de82ae28244c589de0e9bace9a6213362e007394a44c7",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-16-pro-desert-titanium.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "7fba4fe69ed88b9a8af120ee8b1bef53b84612cca4a352ec87983f0b33491a85",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-16-plus-pink",
+      "model": "iphone-16-plus",
+      "color": "pink",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_plus_pink__egpda1o8qu82_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "e676c481e9b4047e81d778cb74a38fe37076cf1c0aaca5562fa4f1d118bb98de",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-16-plus-pink.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "6245f7220b86b165d3234dc9a84bdbe0f2c6d3d4868f7417000b68bf2659db58",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-15-pro-max-blue-titanium",
+      "model": "iphone-15-pro-max",
+      "color": "blue-titanium",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_max_blue_titanium__c8xeminnbm82_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "c5c57f403299932ea66c1e1d6ee1dfa32f492bcc73f67b757552026fb3b884fd",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-15-pro-max-blue-titanium.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "975928a2ad29f3c99931328aaec6be2cd9f470791303b07ca2dbd251e33064d8",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-15-pro-max-natural-titanium",
+      "model": "iphone-15-pro-max",
+      "color": "natural-titanium",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_max_natural_titanium__byvhspupwiuq_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "90e8153bc4ca2dc845fd9224b2b416cca68bd8bc6da305935dfc75044f0dcff3",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-15-pro-max-natural-titanium.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "2f53ad6cdc457155316d275be98f708254b828d9a2e555236f6624ef13343b67",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-15-pro-white-titanium",
+      "model": "iphone-15-pro",
+      "color": "white-titanium",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_white_titanium__gnb53137x2um_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "988ffd9dc05ef97ab2a640fc95a8a3d7811323c10cab1f847853b6e5ceef6741",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-15-pro-white-titanium.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "e6035c75ca57addd2df94382d6e45a5abc0e00f9d727942db35431aa8010483a",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-15-pro-black-titanium",
+      "model": "iphone-15-pro",
+      "color": "black-titanium",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_black_titanium__etz96gq8ruoi_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "ee10fb5119f0906b8b3bd6bbbb93b15f1396f8ee2979be4f4a56dc9d49430207",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-15-pro-black-titanium.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "80af6982e373102d6a78b6d3d1e1029b0f6598a9f2edf4ffba6d88f176308a1f",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-14-pro-max-space-black",
+      "model": "iphone-14-pro-max",
+      "color": "space-black",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_pro_max_space_black__dve23pjslceq_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "a84134e890b303f1b84b752bc2c6a35447d7a00c4b7167b3f5cfdb06062706b7",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-14-pro-max-space-black.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "7f2a8fe3ead0ac3a472f6dd8349d1437e154cd11f943bf7192344b31678f1f7b",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-14-pro-space-black",
+      "model": "iphone-14-pro",
+      "color": "space-black",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_pro_space_black__dym2kqku7n6u_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "039c830f06edf151d1f7f159b521bca8e128a2dbf4cde459230e3ef62bbf5e41",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-14-pro-space-black.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "3b856b808348465dbfda3f1ea0e8313c50e6de34ad6726d6b8dcbbdb5323ba84",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-13-pro-sierra-blue",
+      "model": "iphone-13-pro",
+      "color": "sierra-blue",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_sierra_blue__q5g805k09uym_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "4ea1bc91895671aa9d8d2f11035667eec695747e9ef472043530f972b86f03b1",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-13-pro-sierra-blue.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "eae5d03ae11fe224581fb9f850ecd75c9b7d7fae381317b6f4de49cae01d7254",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-12-pro-max-pacific-blue",
+      "model": "iphone-12-pro-max",
+      "color": "pacific-blue",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_stylesheet": "https://www.apple.com/v/iphone/compare/an/built/styles/overview.built.css",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_pro_max_pacific_blue__i251ea884ei6_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "4b8625e3f8f0bc1c9f95a367541b6b1960288b14963f30469fc227dd5071df4a",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-12-pro-max-pacific-blue.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "7e644fbe06c1b3814cdc8bc2fbe82b4c51fc6d9b5d66ac375d7d4ffee11ffc9c",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "jbl-partybox-520-black",
+      "model": "jbl-partybox-520",
+      "color": "black",
+      "source_page": "https://www.jbl.com/PARTYBOX-520.html",
+      "source_image": "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwbe5e496f/JBL_PARTYBOX_520_HERO_0031_x1.png?sh=800&sw=800",
+      "manufacturer": "JBL / Harman",
+      "original_sha256": "5d32d9e59e0c012a018fe1b81fd4899dc2bff807da7843c34571ded1ffcf5aa8",
+      "original_dimensions": [
+        1605,
+        1605
+      ],
+      "path": "/images/catalogue/2026-12-11/jbl-partybox-520-black.webp",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "sha256": "59f709711ed567b0adb6ee759cdfe319af89fb7deba86fef761d08ee52341492",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "ipad-pro-11-m5",
+      "model": "ipad-pro-11-m5",
+      "color": "multiple",
+      "source_page": "https://support.apple.com/en-ae/125406",
+      "source_image": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/ipad-pro-11-inch-m5.png",
+      "manufacturer": "Apple",
+      "original_sha256": "cab0551fea614d15c09596d1c003de801f53f8b8f880c036cf4ac02a50c6ea64",
+      "original_dimensions": [
+        1000,
+        1000
+      ],
+      "path": "/images/catalogue/2026-12-11/ipad-pro-11-m5.webp",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "sha256": "56af38c23f7099025473bb91457a83a00a64f20fd041303bce7384da2bcb53bc",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "ipad-pro-13-m5",
+      "model": "ipad-pro-13-m5",
+      "color": "multiple",
+      "source_page": "https://support.apple.com/en-ae/125407",
+      "source_image": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/ipad-pro-13-inch-m5.png",
+      "manufacturer": "Apple",
+      "original_sha256": "7536e6208a91ad000930119120dc9e7b7bcb4fe4e2bb565cb4be37a187fb9bd3",
+      "original_dimensions": [
+        1000,
+        1000
+      ],
+      "path": "/images/catalogue/2026-12-11/ipad-pro-13-m5.webp",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "sha256": "1ea925ae0416224e7eeb8b31d04bde09910f279457fdd24571f813d2b064d74d",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "samsung-galaxy-a56-5g-graphite",
+      "model": "samsung-galaxy-a56-5g",
+      "color": "awesome-graphite",
+      "source_page": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a56-5g/buy/",
+      "source_image": "https://images.samsung.com/is/image/samsung/p6pim/ae/sm-a566bzkvmea/gallery/ae-galaxy-a56-5g-sm-a566-sm-a566bzkvmea-545274506?wid=800&hei=800&fmt=png-alpha",
+      "manufacturer": "Samsung",
+      "original_sha256": "9873096dfdef7cb339c7674c7363c340925a324eff1451ceffa1697bd72b6325",
+      "original_dimensions": [
+        800,
+        800
+      ],
+      "path": "/images/catalogue/2026-12-11/samsung-galaxy-a56-5g-graphite.webp",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "8b7a0469c30392680fae4e5edbf26dc0042ba3d59c0e670f69479d5dfee7e911",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "samsung-galaxy-a17-4g-black",
+      "model": "samsung-galaxy-a17-4g",
+      "color": "black",
+      "source_page": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkbeub/",
+      "source_image": "https://images.samsung.com/is/image/samsung/p6pim/uk/sm-a175fzkbeub/gallery/uk-galaxy-a17-sm-a175-sm-a175fzkbeub-thumb-549236997?wid=800&hei=800&fmt=png-alpha",
+      "manufacturer": "Samsung",
+      "original_sha256": "f3db10ff36c82f2a39ce1af0fe30c4f32986ac4b7dfce809165f7a319959f174",
+      "original_dimensions": [
+        800,
+        800
+      ],
+      "path": "/images/catalogue/2026-12-11/samsung-galaxy-a17-4g-black.webp",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "ffd731ae7493b15d4d7eb6a929ad2627c1aa8edbd125345e49de2f4b907ee11f",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "samsung-galaxy-a06-4g-black",
+      "model": "samsung-galaxy-a06-4g",
+      "color": "black",
+      "source_page": "https://www.samsung.com/africa_en/smartphones/galaxy-a/galaxy-a06-black-64gb-sm-a065fzkdafb/",
+      "source_image": "https://images.samsung.com/is/image/samsung/p6pim/africa_en/sm-a065fzkdafb/gallery/africa-en-galaxy-a06-sm-a065-sm-a065fzkdafb-543416187?wid=800&hei=800&fmt=png-alpha",
+      "manufacturer": "Samsung",
+      "original_sha256": "2f6962e787cc4df4ccf25f3001e2309d549396336aa7ed2d07af8e92641b22e2",
+      "original_dimensions": [
+        800,
+        800
+      ],
+      "path": "/images/catalogue/2026-12-11/samsung-galaxy-a06-4g-black.webp",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "a6f18d4f6e7c75be81d9a402b67e52cf2ad9c95db04f16c575723d3eaf90fa94",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "samsung-galaxy-a07-4g-black",
+      "model": "samsung-galaxy-a07-4g",
+      "color": "black",
+      "source_page": "https://www.samsung.com/ae/business/smartphones/galaxy-a/galaxy-a07-black-64gb-sm-a075fzkdmea/buy/",
+      "source_image": "https://images.samsung.com/is/image/samsung/p6pim/ae/sm-a075fzkdmea/gallery/ae-galaxy-a07-sm-a075-sm-a075fzkdmea-548592701?wid=800&hei=800&fmt=png-alpha",
+      "manufacturer": "Samsung",
+      "original_sha256": "fc26fbc1b87b4ae53da881c6e4df117caffe8d4e143a249e327d26f2edaa2475",
+      "original_dimensions": [
+        800,
+        800
+      ],
+      "path": "/images/catalogue/2026-12-11/samsung-galaxy-a07-4g-black.webp",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "4ee81caa71b9c360ab5bf0872cd71683200f8a7f6847f0934280b768989fe4ff",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "samsung-galaxy-xcover7-black",
+      "model": "samsung-galaxy-xcover7",
+      "color": "black",
+      "source_page": "https://www.samsung.com/ae/business/smartphones/xcover/galaxy-xcover7-sm-g556bzkdmda/buy/",
+      "source_image": "https://images.samsung.com/is/image/samsung/p6pim/ae/sm-g556bzkdmda/gallery/ae-galaxy-xcover7-sm-g556b-sm-g556bzkdmda-539805909?wid=800&hei=800&fmt=png-alpha",
+      "manufacturer": "Samsung",
+      "original_sha256": "348c40dca0318dba4bf99f50fd77ed643280e18ebf1911815cf4f83c537ff79d",
+      "original_dimensions": [
+        800,
+        800
+      ],
+      "path": "/images/catalogue/2026-12-11/samsung-galaxy-xcover7-black.webp",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "9f4285dcad74fcb35fdb00f93a457ae3bf5689e729456959c381408065a8196b",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "honor-x7e-black",
+      "model": "honor-x7e",
+      "color": "midnight-black",
+      "source_page": "https://www.honor.com/global/phones/honor-x7e/spec/",
+      "source_image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7e/honor-x7e-black-back.png",
+      "manufacturer": "HONOR",
+      "original_sha256": "503da62e8b1e264ef90bb4ccfd88d6b81e7b88595942876a0df884ab322d7e37",
+      "original_dimensions": [
+        250,
+        532
+      ],
+      "path": "/images/catalogue/2026-12-11/honor-x7e-black.webp",
+      "dimensions": [
+        250,
+        532
+      ],
+      "sha256": "ebc85aa9960c817e68fa0c21fd3c053817862793f83bdccddc740e6682d6aad9",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "samsung-galaxy-s24-plus-black",
+      "model": "samsung-galaxy-s24-plus",
+      "color": "onyx-black",
+      "source_page": "https://www.samsung.com/ae/smartphones/galaxy-s/galaxy-s24-plus-onyx-black-256gb-sm-s926bzkbmea/",
+      "source_image": "https://images.samsung.com/is/image/samsung/p6pim/ae/2401/gallery/ae-galaxy-s24-plus-490696-sm-s926bzkbmea-thumb-539417237?wid=800&hei=800&fmt=png-alpha",
+      "manufacturer": "Samsung",
+      "original_sha256": "538e8f593dc37c616464a573b5ff8433259e1921483c28efed91d39413f28961",
+      "original_dimensions": [
+        800,
+        800
+      ],
+      "path": "/images/catalogue/2026-12-11/samsung-galaxy-s24-plus-black.webp",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "06b350d95a16d1d115ae76a0ff0b0a8d14a8fd5262461314c0443d6e3b9cbd2c",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-14-plus-midnight",
+      "model": "iphone-14-plus",
+      "color": "midnight",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_plus_midnight__c9kmil1aq0ae_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "510a2a5310854c6aac6527e48a0b3cf69a4acf1a1525c2793876bc46ee91db9c",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-14-plus-midnight.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "50e0d2a9d028ddaf4d35f264f7d1f1fdb6a804cbe6b2b1e4bd96e85a05dabc1c",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-13-pro-max-graphite",
+      "model": "iphone-13-pro-max",
+      "color": "graphite",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_max_graphite__e0rjnrin6ncm_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "592f57ecad9cddf751ed752634a7f0a6aee07b0df1a205c0937693bd03c3984a",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-13-pro-max-graphite.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "a74925d31a40b1fdde3cc309cd927f0498190650b40450ad7cf9737734f9adb5",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-13-pro-graphite",
+      "model": "iphone-13-pro",
+      "color": "graphite",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_graphite__1v1ipyvu1eae_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "f9c2d97f001ca16616e9671fa9aef9d3aa1aec92b22b8c94f1dcb29cfd9980af",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-13-pro-graphite.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "ced7ae02a852277538565b1c07f3bf9142d0c9823a9e3e3bcbb65c5857226275",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-13-mini-midnight",
+      "model": "iphone-13-mini",
+      "color": "midnight",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_mini_midnight__e8z05098gnma_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "eef91f1e9866729d20137a9130b6f41bb5a23a13b36e1aa9b4033838906aaabd",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-13-mini-midnight.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "0e1b9498c941f3924214f6ee1baa55866a2f17750d14618394e83b77032078a3",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-12-pro-graphite",
+      "model": "iphone-12-pro",
+      "color": "graphite",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_pro_graphite__exopjoz6u2ye_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "971db8758b1f32545acd13e855795c4a283826834e9518cbe5a26bd1a4e7ec19",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-12-pro-graphite.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "110c7260cdddd4e9b942291f104a901656772b38a7653c1f0d6c8a7c520a7749",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-11-black",
+      "model": "iphone-11",
+      "color": "black",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_black__luskajpcyaaa_large_2x.jpg",
+      "manufacturer": "Apple",
+      "original_sha256": "30a7cfc00d4cb906a6020e7591d5fba99dd384a90f9dc3157ac652f01b59613b",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-11-black.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "018cb7bbeabf0aa32ca185db523464e9e7491bc32c6ae0421fccdccec4440965",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "nintendo-switch-neon-blue-red",
+      "model": "nintendo-switch",
+      "color": "neon-blue-red",
+      "source_page": "https://www.nintendo.com/ph/hardware/switch/",
+      "source_image": "https://www.nintendo.com/ph/hardware/switch/img/01-hero/local-hero__pic_had.png?imbypass=true",
+      "manufacturer": "Nintendo",
+      "original_sha256": "7e89dadb7c83881a9d5e7b69112099fb0a3b2cfc62ba3ae2106cc900b7c49db5",
+      "original_dimensions": [
+        437,
+        183
+      ],
+      "path": "/images/catalogue/2026-12-11/nintendo-switch-neon-blue-red.webp",
+      "dimensions": [
+        437,
+        183
+      ],
+      "sha256": "c4ae83e2f3aa975ee7addf0135867c57f19eb439a99be3fa241dba94aa6ed4f8",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "samsung-galaxy-s23-plus-black",
+      "model": "samsung-galaxy-s23-plus",
+      "color": "phantom-black",
+      "manufacturer": "Samsung",
+      "source_page": "https://www.samsung.com/ae/smartphones/galaxy-s23/buy/",
+      "source_image": "https://images.samsung.com/is/image/samsung/p6pim/ae/2302/gallery/ae-galaxy-s23-s916-sm-s916bzkbmea-534837843?wid=800&hei=800&fmt=png-alpha",
+      "original_sha256": "47aa372cd2afa604459dc280a740c030e35be2fedf1d1752e46f45d4689c655d",
+      "original_dimensions": [
+        800,
+        800
+      ],
+      "path": "/images/catalogue/2026-12-11/samsung-galaxy-s23-plus-black.webp",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "1721d0db8989169ffb5dd123ef5598e2a27da71c48ae2cce600f28e17a17a151",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "ipad-mini-6",
+      "model": "ipad-mini-6",
+      "color": "multiple",
+      "manufacturer": "Apple",
+      "source_page": "https://support.apple.com/en-ae/111886",
+      "source_image": "https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111886_sp850-ipad-mini-6gen-480.png",
+      "original_sha256": "cfc50c64cdddf83543831816a2ea2d7a1e56b3b01023d806f7db6ca423275f97",
+      "original_dimensions": [
+        480,
+        480
+      ],
+      "path": "/images/catalogue/2026-12-11/ipad-mini-6.webp",
+      "dimensions": [
+        480,
+        480
+      ],
+      "sha256": "29d2f4d083976fc2e120e903bc9e784ad2cfc522750f3b78c45b13a90d1c7d87",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "airpods-max-2",
+      "model": "airpods-max-2",
+      "color": "purple",
+      "manufacturer": "Apple",
+      "source_page": "https://support.apple.com/en-ae/126620",
+      "source_image": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/airpods-max-2.png",
+      "original_sha256": "c90a9fc6c05c3247db4a7a7145aed3c6a4b36c741eb17cdc43c0bb3ef3356ee0",
+      "original_dimensions": [
+        1000,
+        1000
+      ],
+      "path": "/images/catalogue/2026-12-11/airpods-max-2.webp",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "sha256": "2405d7c782f8e4ff47bb17aff0e9ddc3b503fa1185f2f0b899aecaa6d7ffcb5f",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original device branding, keyboard markings or device interface retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "apple-watch-series-9",
+      "model": "apple-watch-series-9",
+      "color": "midnight",
+      "manufacturer": "Apple",
+      "source_page": "https://support.apple.com/en-ae/111833",
+      "source_image": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/apple-watch-series-9.png",
+      "original_sha256": "dda62d268f9cdca308afab7319ae9dbc13c4534ddc1d69d9be927a0ddcdf17a2",
+      "original_dimensions": [
+        1000,
+        1000
+      ],
+      "path": "/images/catalogue/2026-12-11/apple-watch-series-9.webp",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "sha256": "37c3104de4ca834afd39dbe9c0919f556214d320d868ff91999e9f0c28a9ea62",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original device branding, keyboard markings or device interface retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "apple-watch-series-8",
+      "model": "apple-watch-series-8",
+      "color": "multiple",
+      "manufacturer": "Apple",
+      "source_page": "https://support.apple.com/en-ae/111848",
+      "source_image": "https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111848_apple-watch-series8.png",
+      "original_sha256": "130b0f44b6cd97d82dbab4f91a92cc390a69163501e3f499f76b93f4857b3864",
+      "original_dimensions": [
+        917,
+        703
+      ],
+      "path": "/images/catalogue/2026-12-11/apple-watch-series-8.webp",
+      "dimensions": [
+        917,
+        703
+      ],
+      "sha256": "961c5b0bf453c6ab539ec68bcf0a1152d68ddf4ba806e146afe9fbce4999f627",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original device branding, keyboard markings or device interface retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "macbook-air-m1-2020",
+      "model": "macbook-air-m1-2020",
+      "color": "gold",
+      "manufacturer": "Apple",
+      "source_page": "https://support.apple.com/en-ae/111883",
+      "source_image": "https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111883_macbookair.png",
+      "original_sha256": "1e092fd8d0195f031019b2bd31c4795fc5bdad4204c7aef14107abda4cfb5186",
+      "original_dimensions": [
+        942,
+        598
+      ],
+      "path": "/images/catalogue/2026-12-11/macbook-air-m1-2020.webp",
+      "dimensions": [
+        942,
+        598
+      ],
+      "sha256": "79c377ad033949e3f22f4e1d351e5321926da776230bef822ec8d10ffba7883d",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original device branding, keyboard markings or device interface retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "iphone-14-blue",
+      "model": "iphone-14",
+      "color": "blue",
+      "manufacturer": "Apple",
+      "source_page": "https://www.apple.com/ae/iphone/compare/",
+      "source_image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_blue__c9pjeddi2qye_large_2x.jpg",
+      "original_sha256": "7233b7f9417e9954d0a70a1af14e3400b280d7a7b5b93763b96bfed9df6cbdb4",
+      "original_dimensions": [
+        612,
+        760
+      ],
+      "path": "/images/catalogue/2026-12-11/iphone-14-blue.webp",
+      "dimensions": [
+        612,
+        760
+      ],
+      "sha256": "b5e445e045e874607ce122797860d4c963851e0ed02ba96715f623cb582e1bea",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original device branding, keyboard markings or device interface retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "samsung-galaxy-s22-graphite",
+      "model": "samsung-galaxy-s22",
+      "color": "graphite",
+      "manufacturer": "Samsung",
+      "source_page": "https://api.samsungmobilepress.com/media-assets/galaxy-s22/",
+      "source_image": "https://api.samsungmobilepress.com/file/C51728611813437BC5CA3C5E719AEFFD4495652744A9D7674AA99F3DA68EE4E00151D942152D3F11DE0968E432200755FB906211A0ECD1DF6D5B9831CB70FBD85B46598C31861AA89EA45D01B92E99D09BC27A6FD0F79B19A81789891D8CF1957A01609B922DEFA794631AB343DAA700BFA6C73B577AF2F48C86FCFE97B9EA971BE5119BD930076378CBA4DB7E7FEFFB",
+      "original_dimensions": [
+        800,
+        533
+      ],
+      "original_sha256": "702f24341eaf806888b4605ffb03daa497f05795d2d5b102eca7981c6d02416f",
+      "path": "/images/catalogue/2026-12-11/samsung-galaxy-s22-graphite.webp",
+      "dimensions": [
+        800,
+        533
+      ],
+      "sha256": "8d057dc6280bb40fba6d924356d06f1b60e6e4a28f5ff85e0b62302c3bc0e074",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding, physical markings and device interface retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "samsung-galaxy-z-flip4-purple",
+      "model": "samsung-galaxy-z-flip4",
+      "color": "bora-purple",
+      "manufacturer": "Samsung",
+      "source_page": "https://api.samsungmobilepress.com/media-assets/galaxy-z-flip4/",
+      "source_image": "https://api.samsungmobilepress.com/file/A7D1A3F64FC8C55AA2E0E54B5BF57BEB7C88382B5DE500A3C5B5ACC604B954FC1C967F6063DA723B1B396D96499C087D8334407BAEFA2282469277F47340DFAE9B6F717EE16DE2B8250B89FDC630B26008CA3A2901447C33AD3B49E5928FEE17BB2FEC8FCF16C018A9D09EDB8213F7B345FC9CA416CC6D7824C0793978F58DF5C7D6D0731D085AE597941790D3EBAF735554FDBDF2D3DFBDF3DF337471CC369B",
+      "original_dimensions": [
+        800,
+        533
+      ],
+      "original_sha256": "8fb630f420eea19a4e29f523e7633a9d710497c974b092786935485da2c7a975",
+      "path": "/images/catalogue/2026-12-11/samsung-galaxy-z-flip4-purple.webp",
+      "dimensions": [
+        800,
+        533
+      ],
+      "sha256": "d0f12e5f74b2564370b4f92bc1a888de24a9ce2800355bee77baf54a38e957b8",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding, physical markings and device interface retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "samsung-viewfinity-s7-s32d706eam",
+      "model": "samsung-viewfinity-s7-s32d706eam",
+      "color": "black",
+      "manufacturer": "Samsung",
+      "source_page": "https://www.samsung.com/ae/business/monitors/high-resolution/viewfinity-s7-uhd-hdr10-easysetupstand-ls32d706eamxue/",
+      "source_image": "https://images.samsung.com/is/image/samsung/p6pim/ae/ls32d706eamxue/gallery/ae-viewfinity-s7-27s700d27s702d27s704d-27s706d32s700d32s702d32s704d32s706d-506578-ls32d706eamxue-541527482?wid=800&hei=800&fmt=png-alpha",
+      "original_dimensions": [
+        800,
+        800
+      ],
+      "original_sha256": "edcabcb0fa01149aaecd4cfc574c4ed77678531092f7a2009142831a9c1d94c7",
+      "path": "/images/catalogue/2026-12-11/samsung-viewfinity-s7-s32d706eam.webp",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "ecafb845f75d9b2efa702eca308fab5cc3f3fb720555d2ffec4c644c4c1680a0",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding, physical markings and device interface retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "sony-dualsense-white",
+      "model": "sony-dualsense",
+      "color": "white",
+      "manufacturer": "Sony / PlayStation",
+      "source_page": "https://www.playstation.com/en-ae/accessories/dualsense-wireless-controller/",
+      "source_image": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-white-screenshot-04-en-08dec21?$800px$",
+      "original_dimensions": [
+        800,
+        450
+      ],
+      "original_sha256": "21077519a6613c32515d912e9d96a87d290b0e7aea11b5b6857f93b547f52108",
+      "path": "/images/catalogue/2026-12-11/sony-dualsense-white.webp",
+      "dimensions": [
+        800,
+        450
+      ],
+      "sha256": "ea583c826bfe145d2bdc048fc1c2b242f7fd42c5ed264268a95e44bcd81ce0fb",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding, physical markings and device interface retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    },
+    {
+      "key": "nokia-t20-blue",
+      "model": "nokia-t20",
+      "color": "ocean-blue",
+      "manufacturer": "HMD / Nokia",
+      "source_page": "https://www.hmd.com/en_int/nokia-t-20",
+      "source_image": "https://cdn.sanity.io/images/nsyec4mj/production/06c33a9c59ac323788aa0d6a7d6b3e0902898b29-2400x1693.webp?w=1000&auto=format",
+      "original_sha256": "7f2429e9a33f96299d8589a6825c062603404da2985d544303d3f362beb6ec59",
+      "original_dimensions": [
+        1000,
+        705
+      ],
+      "path": "/images/catalogue/2026-12-11/nokia-t20-blue.webp",
+      "dimensions": [
+        1000,
+        705
+      ],
+      "sha256": "4638ce8b067c8a77d7f53870ddbab60b5e0809989eb9aa443130dd991dbe1299",
+      "visually_checked": true,
+      "visual_check": "No added promotional text or watermarks; original product branding, physical markings and device interface retained.",
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+    }
+  ]
+}

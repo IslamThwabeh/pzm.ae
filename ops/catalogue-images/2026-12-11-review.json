@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-11",
+  "pages": {
+    "brand-new": {
+      "with_photo": 18,
+      "colour_to_be_confirmed": 8
+    },
+    "buy-used": {
+      "with_photo": 40,
+      "pending_photo": 46,
+      "colour_to_be_confirmed": 25
+    },
+    "ar/brand-new": {
+      "with_photo": 18,
+      "colour_to_be_confirmed": 8
+    },
+    "ar/buy-used": {
+      "with_photo": 40,
+      "pending_photo": 46,
+      "colour_to_be_confirmed": 25
+    }
+  },
+  "pending": [
+    {
+      "page": "buy-used",
+      "name": "iPhone 16 PRO MAX GOLD 512GB BATTERY 94%",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "iPhone 16 PRO GOLD 256GB BATTERY 89%",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "GOOGLE 7 PRO 128GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Gaming ASUS LAPTOP AMD RYZEN 7 6800H RAM 16GB SSD 1TB GPU RTX 3070",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Gaming LENOVO LAPTOP AMD RYZEN 5600H 16GB/SSD 480GB GPU: 3050",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "MACBOOK AIR 2016 8GB/256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "MACBOOK PRO i7 2015 RAM 16GB SSD 256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "MacBook Pro 2016 8GB/256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "MacBook AIR 2013 4GB/256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "MacBook pro intel i5 8GB/256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "MacBook pro intel i5 8GB/256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "MacBook Air 2013 intel i5 4GB/1TB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "LENOVO ThinkBook 16P i7 Ultra RAM 16GB 1TB NVME Like New",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Lenovo intel i3 8130u 12GB/480GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Lenovo i7 8550u 8GB/256GB Touch Display",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Lenovo CORE i5 11th GENERATION RAM8 GB SSD480 GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Lenovo i5 12th GEN RAM 8GB/ SSD 480GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "LENOVO i5 12th GEN RAM 16GB SSD 1TB WITH BOX",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Lenovo THINKBOOK i5 13th Gen 8GB/256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Lenovo THINKBOOK i5 13th GENERATION 8GB/256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "LENOVO i7 13th GEN RAM 16GB SSD 512GB WITH BOX",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "HP Core i7 8th GEN 8GB / SSD 256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "HP Core i3 6th GEN 8GB / SSD 128GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "MICROSOFT i7 10TH GEN RAM 16GB SSD 256GB WITH TOUCH DISPLAY",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "MICROSOFT Surface 3 4GB/128 GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Dell Inspiron 3558 i5 5th Gen 512GB/8GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Dell i5 8TH GEN RAM 8GB SSD 256GB TOUCH DISPLAY",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "HUAWEI LAPTOP Ryzen 5 256GB RAM 8GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "BVATE LAPTOP dual core N4020 RAM 6GB SSD 256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Acer LAPTOP i7 10th GEN 8GB/ SSD 240GB HDD 1TB WITH fingerprint",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Acer LAPTOP i7 11th GEN RAM 8GB SSD 256GB HDD 1TB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "ASUS LAPTOP N4500 RAM 4GB SSD 128GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "IPAD 9TH GEN 64 GB GREY WI-FI",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Huawei Matepad SE 8/128GB WITH BOX",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Apple pen",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "XBOX One --- 1pcs",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Gaming PC AMD Ryzen 5 7th GEN RAM DDR5 16GB NVME 1TB GPU RTX 5060",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Gaming PC CORE i5 14th GEN RAM DDR5 16GB NVME 1TB GPU RTX 5050",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "CORE i5 14th GEN RAM DDR5 16GB NVME 1TB GPU RTX 4060",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Gaming PC i5 11th GEN RAM DDR4 16GB NVME 1TB GPU RTX 3060Ti",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Gaming PC i7 12th GEN RAM DDR4 16GB SSD 256GB / HDD 1TB GPU RTX 3060",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "INTEL Xeon CPU RAM 24 GB HARDRIVE HDD 1TB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Gaming Monitor LG 240HZ 45GR95QE-B 45'' UltraGear WQHD OLED Curved Monitor, 240Hz Refresh Rate, 0.03ms Response Time, 21:9 Aspect Ratio, 1.07B Color Depth, 178º Viewing Angle, HDR 10, Black | 45GR95QE-B",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "SAMSUNG Flat MONITOR | DB+HDMI s32dg502em 120Hz 32 INCH",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "Lenovo ALL IN ONE i3 10th GEN 8/256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    },
+    {
+      "page": "buy-used",
+      "name": "HP i5 4th GEN 8/256GB",
+      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
+    }
+  ],
+  "merchant_items": 17,
+  "merchant_images_pending": 79
+}
