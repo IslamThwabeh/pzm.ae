@@ -92,7 +92,19 @@ def image_markup(name, condition, lang="en"):
         return '<span class="item-photo-pending">' + text + '</span>', ""
     used = condition != "new"
     alt = ("صورة مرجعية: " if lang == "ar" else "Catalogue reference: ") + asset["model"].replace("-", " ") + " — " + asset["color"].replace("-", " ")
-    photo = f'<img src="{asset["path"]}" alt="{escape(alt, quote=True)}" class="item-thumb" width="96" height="112" loading="lazy" decoding="async">'
+    width, height = asset["dimensions"]
+    left, top, subject_width, subject_height = asset.get("display_bounds", [0, 0, width, height])
+    framing = (
+        f"--photo-ratio:{subject_width / subject_height:.6f};"
+        f"--image-width:{100 * width / subject_width:.6f}%;"
+        f"--image-left:{-100 * left / subject_width:.6f}%;"
+        f"--image-top:{-100 * top / subject_height:.6f}%;"
+    )
+    photo = (
+        '<span class="item-photo"><span class="item-photo-crop" style="' + framing + '">'
+        f'<img src="{asset["path"]}" alt="{escape(alt, quote=True)}" class="item-thumb" width="{width}" height="{height}" loading="lazy" decoding="async">'
+        '</span></span>'
+    )
     notes = []
     if used:
         notes.append("صورة مرجعية — ليست للجهاز المعروض" if lang == "ar" else "Reference image — not the actual device")

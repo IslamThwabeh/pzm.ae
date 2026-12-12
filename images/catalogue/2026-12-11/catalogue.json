@@ -26,7 +26,13 @@
       "sha256": "71935d38e3843e3500e4e0e7fe730fd030ea9f2326712474b9af5355fcfd58da",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        118,
+        129,
+        608,
+        737
+      ]
     },
     {
       "key": "iphone-18-pro-burgundy",
@@ -48,7 +54,13 @@
       "sha256": "6e66a36223e2396478bfe5bd49e4ae0289ee26bff5cf6538e44bbfcac1430a79",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        140,
+        189,
+        565,
+        675
+      ]
     },
     {
       "key": "iphone-18-pro-black",
@@ -70,7 +82,13 @@
       "sha256": "8aae0b0ba38e3dfb549e2bb3c6459bf193af90df69e6b6f9021d0ed43146fdfb",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        140,
+        189,
+        565,
+        675
+      ]
     },
     {
       "key": "iphone-18-pro-silver",
@@ -92,7 +110,13 @@
       "sha256": "d48977f6d4f76991ea6d9875f4ac32bfd4998f8bf8f2f59e34399cf97c3e91bd",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        140,
+        189,
+        565,
+        675
+      ]
     },
     {
       "key": "iphone-17-pro-cosmic-orange",
@@ -115,7 +139,13 @@
       "sha256": "6f1fd55d5e416f63c0a57412d599b8e092a98fecad473fc5d48cc0804ee3b008",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        25,
+        89,
+        561,
+        671
+      ]
     },
     {
       "key": "iphone-17-pro-max-cosmic-orange",
@@ -138,7 +168,13 @@
       "sha256": "2b9e9356d5d21d372df772ec8fdc0f404571052558207c7513d528a7f65743a0",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        11,
+        30,
+        589,
+        730
+      ]
     },
     {
       "key": "iphone-17-pro-max-deep-blue",
@@ -161,7 +197,13 @@
       "sha256": "721efb8e1cfdb5504fbf8750a066e10b48d877c20f52b73706dc9b416874a58f",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        11,
+        30,
+        589,
+        730
+      ]
     },
     {
       "key": "iphone-16-pro-max-black-titanium",
@@ -184,7 +226,13 @@
       "sha256": "9cc99724f18383e70ad2c52e68d200426969286aede1f33db147e7884aaa51e6",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        5,
+        31,
+        602,
+        729
+      ]
     },
     {
       "key": "iphone-16-pro-max-desert-titanium",
@@ -207,7 +255,13 @@
       "sha256": "2c617bd693efdc9ef9399b6d6fca28e851045d75dd03d1cb9047ffae5e06df21",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        5,
+        31,
+        602,
+        729
+      ]
     },
     {
       "key": "iphone-16-pro-white-titanium",
@@ -230,7 +284,13 @@
       "sha256": "d96f5a7063544ac22c78221cbd52a7befcdacaab9c6d8b4957bfc22aee970ec5",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        26,
+        91,
+        560,
+        669
+      ]
     },
     {
       "key": "iphone-16-pro-desert-titanium",
@@ -253,7 +313,13 @@
       "sha256": "7fba4fe69ed88b9a8af120ee8b1bef53b84612cca4a352ec87983f0b33491a85",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        26,
+        91,
+        560,
+        669
+      ]
     },
     {
       "key": "iphone-16-plus-pink",
@@ -276,7 +342,13 @@
       "sha256": "6245f7220b86b165d3234dc9a84bdbe0f2c6d3d4868f7417000b68bf2659db58",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        6,
+        40,
+        601,
+        720
+      ]
     },
     {
       "key": "iphone-15-pro-max-blue-titanium",
@@ -299,7 +371,13 @@
       "sha256": "975928a2ad29f3c99931328aaec6be2cd9f470791303b07ca2dbd251e33064d8",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        2,
+        31,
+        608,
+        729
+      ]
     },
     {
       "key": "iphone-15-pro-max-natural-titanium",
@@ -322,7 +400,13 @@
       "sha256": "2f53ad6cdc457155316d275be98f708254b828d9a2e555236f6624ef13343b67",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        2,
+        31,
+        608,
+        729
+      ]
     },
     {
       "key": "iphone-15-pro-white-titanium",
@@ -345,7 +429,13 @@
       "sha256": "e6035c75ca57addd2df94382d6e45a5abc0e00f9d727942db35431aa8010483a",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        27,
+        94,
+        559,
+        666
+      ]
     },
     {
       "key": "iphone-15-pro-black-titanium",
@@ -368,7 +458,13 @@
       "sha256": "80af6982e373102d6a78b6d3d1e1029b0f6598a9f2edf4ffba6d88f176308a1f",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        27,
+        94,
+        559,
+        666
+      ]
     },
     {
       "key": "iphone-14-pro-max-space-black",
@@ -391,7 +487,13 @@
       "sha256": "7f2a8fe3ead0ac3a472f6dd8349d1437e154cd11f943bf7192344b31678f1f7b",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        18,
+        31,
+        576,
+        729
+      ]
     },
     {
       "key": "iphone-14-pro-space-black",
@@ -414,7 +516,13 @@
       "sha256": "3b856b808348465dbfda3f1ea0e8313c50e6de34ad6726d6b8dcbbdb5323ba84",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        25,
+        92,
+        562,
+        668
+      ]
     },
     {
       "key": "iphone-13-pro-sierra-blue",
@@ -437,7 +545,13 @@
       "sha256": "eae5d03ae11fe224581fb9f850ecd75c9b7d7fae381317b6f4de49cae01d7254",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        35,
+        94,
+        542,
+        666
+      ]
     },
     {
       "key": "iphone-12-pro-max-pacific-blue",
@@ -460,7 +574,13 @@
       "sha256": "7e644fbe06c1b3814cdc8bc2fbe82b4c51fc6d9b5d66ac375d7d4ffee11ffc9c",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        28,
+        33,
+        555,
+        727
+      ]
     },
     {
       "key": "jbl-partybox-520-black",
@@ -482,7 +602,13 @@
       "sha256": "59f709711ed567b0adb6ee759cdfe319af89fb7deba86fef761d08ee52341492",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        237,
+        50,
+        516,
+        896
+      ]
     },
     {
       "key": "ipad-pro-11-m5",
@@ -504,7 +630,13 @@
       "sha256": "56af38c23f7099025473bb91457a83a00a64f20fd041303bce7384da2bcb53bc",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        50,
+        68,
+        900,
+        864
+      ]
     },
     {
       "key": "ipad-pro-13-m5",
@@ -526,7 +658,13 @@
       "sha256": "1ea925ae0416224e7eeb8b31d04bde09910f279457fdd24571f813d2b064d74d",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        0,
+        21,
+        1000,
+        959
+      ]
     },
     {
       "key": "samsung-galaxy-a56-5g-graphite",
@@ -548,7 +686,13 @@
       "sha256": "8b7a0469c30392680fae4e5edbf26dc0042ba3d59c0e670f69479d5dfee7e911",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        210,
+        158,
+        380,
+        483
+      ]
     },
     {
       "key": "samsung-galaxy-a17-4g-black",
@@ -570,7 +714,13 @@
       "sha256": "ffd731ae7493b15d4d7eb6a929ad2627c1aa8edbd125345e49de2f4b907ee11f",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        271,
+        245,
+        259,
+        310
+      ]
     },
     {
       "key": "samsung-galaxy-a06-4g-black",
@@ -592,7 +742,13 @@
       "sha256": "a6f18d4f6e7c75be81d9a402b67e52cf2ad9c95db04f16c575723d3eaf90fa94",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        276,
+        149,
+        249,
+        501
+      ]
     },
     {
       "key": "samsung-galaxy-a07-4g-black",
@@ -614,7 +770,13 @@
       "sha256": "4ee81caa71b9c360ab5bf0872cd71683200f8a7f6847f0934280b768989fe4ff",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        272,
+        145,
+        253,
+        508
+      ]
     },
     {
       "key": "samsung-galaxy-xcover7-black",
@@ -636,7 +798,13 @@
       "sha256": "9f4285dcad74fcb35fdb00f93a457ae3bf5689e729456959c381408065a8196b",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        282,
+        137,
+        236,
+        525
+      ]
     },
     {
       "key": "honor-x7e-black",
@@ -658,7 +826,13 @@
       "sha256": "ebc85aa9960c817e68fa0c21fd3c053817862793f83bdccddc740e6682d6aad9",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        0,
+        0,
+        250,
+        532
+      ]
     },
     {
       "key": "samsung-galaxy-s24-plus-black",
@@ -680,7 +854,13 @@
       "sha256": "06b350d95a16d1d115ae76a0ff0b0a8d14a8fd5262461314c0443d6e3b9cbd2c",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        277,
+        250,
+        247,
+        300
+      ]
     },
     {
       "key": "iphone-14-plus-midnight",
@@ -702,7 +882,13 @@
       "sha256": "50e0d2a9d028ddaf4d35f264f7d1f1fdb6a804cbe6b2b1e4bd96e85a05dabc1c",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        28,
+        31,
+        555,
+        729
+      ]
     },
     {
       "key": "iphone-13-pro-max-graphite",
@@ -724,7 +910,13 @@
       "sha256": "a74925d31a40b1fdde3cc309cd927f0498190650b40450ad7cf9737734f9adb5",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        21,
+        35,
+        570,
+        725
+      ]
     },
     {
       "key": "iphone-13-pro-graphite",
@@ -746,7 +938,13 @@
       "sha256": "ced7ae02a852277538565b1c07f3bf9142d0c9823a9e3e3bcbb65c5857226275",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        35,
+        95,
+        543,
+        665
+      ]
     },
     {
       "key": "iphone-13-mini-midnight",
@@ -768,7 +966,13 @@
       "sha256": "0e1b9498c941f3924214f6ee1baa55866a2f17750d14618394e83b77032078a3",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        74,
+        165,
+        465,
+        595
+      ]
     },
     {
       "key": "iphone-12-pro-graphite",
@@ -790,7 +994,13 @@
       "sha256": "110c7260cdddd4e9b942291f104a901656772b38a7653c1f0d6c8a7c520a7749",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        53,
+        97,
+        508,
+        663
+      ]
     },
     {
       "key": "iphone-11-black",
@@ -812,7 +1022,13 @@
       "sha256": "018cb7bbeabf0aa32ca185db523464e9e7491bc32c6ae0421fccdccec4440965",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        47,
+        78,
+        518,
+        682
+      ]
     },
     {
       "key": "nintendo-switch-neon-blue-red",
@@ -834,7 +1050,13 @@
       "sha256": "c4ae83e2f3aa975ee7addf0135867c57f19eb439a99be3fa241dba94aa6ed4f8",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        0,
+        0,
+        437,
+        183
+      ]
     },
     {
       "key": "samsung-galaxy-s23-plus-black",
@@ -856,7 +1078,13 @@
       "sha256": "1721d0db8989169ffb5dd123ef5598e2a27da71c48ae2cce600f28e17a17a151",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        203,
+        164,
+        395,
+        471
+      ]
     },
     {
       "key": "ipad-mini-6",
@@ -878,7 +1106,13 @@
       "sha256": "29d2f4d083976fc2e120e903bc9e784ad2cfc522750f3b78c45b13a90d1c7d87",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        0,
+        23,
+        480,
+        434
+      ]
     },
     {
       "key": "airpods-max-2",
@@ -900,7 +1134,13 @@
       "sha256": "2405d7c782f8e4ff47bb17aff0e9ddc3b503fa1185f2f0b899aecaa6d7ffcb5f",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original device branding, keyboard markings or device interface retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        43,
+        0,
+        915,
+        1000
+      ]
     },
     {
       "key": "apple-watch-series-9",
@@ -922,7 +1162,13 @@
       "sha256": "37c3104de4ca834afd39dbe9c0919f556214d320d868ff91999e9f0c28a9ea62",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original device branding, keyboard markings or device interface retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        63,
+        0,
+        874,
+        1000
+      ]
     },
     {
       "key": "apple-watch-series-8",
@@ -944,7 +1190,13 @@
       "sha256": "961c5b0bf453c6ab539ec68bcf0a1152d68ddf4ba806e146afe9fbce4999f627",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original device branding, keyboard markings or device interface retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        0,
+        0,
+        917,
+        703
+      ]
     },
     {
       "key": "macbook-air-m1-2020",
@@ -966,7 +1218,13 @@
       "sha256": "79c377ad033949e3f22f4e1d351e5321926da776230bef822ec8d10ffba7883d",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original device branding, keyboard markings or device interface retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        0,
+        0,
+        942,
+        598
+      ]
     },
     {
       "key": "iphone-14-blue",
@@ -988,7 +1246,13 @@
       "sha256": "b5e445e045e874607ce122797860d4c963851e0ed02ba96715f623cb582e1bea",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original device branding, keyboard markings or device interface retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        45,
+        95,
+        522,
+        665
+      ]
     },
     {
       "key": "samsung-galaxy-s22-graphite",
@@ -1010,7 +1274,13 @@
       "sha256": "8d057dc6280bb40fba6d924356d06f1b60e6e4a28f5ff85e0b62302c3bc0e074",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding, physical markings and device interface retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        287,
+        47,
+        226,
+        439
+      ]
     },
     {
       "key": "samsung-galaxy-z-flip4-purple",
@@ -1032,7 +1302,13 @@
       "sha256": "d0f12e5f74b2564370b4f92bc1a888de24a9ce2800355bee77baf54a38e957b8",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding, physical markings and device interface retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        278,
+        9,
+        241,
+        516
+      ]
     },
     {
       "key": "samsung-viewfinity-s7-s32d706eam",
@@ -1054,7 +1330,13 @@
       "sha256": "ecafb845f75d9b2efa702eca308fab5cc3f3fb720555d2ffec4c644c4c1680a0",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding, physical markings and device interface retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        23,
+        124,
+        754,
+        551
+      ]
     },
     {
       "key": "sony-dualsense-white",
@@ -1076,7 +1358,13 @@
       "sha256": "ea583c826bfe145d2bdc048fc1c2b242f7fd42c5ed264268a95e44bcd81ce0fb",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding, physical markings and device interface retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        153,
+        121,
+        494,
+        212
+      ]
     },
     {
       "key": "nokia-t20-blue",
@@ -1098,7 +1386,14 @@
       "sha256": "4638ce8b067c8a77d7f53870ddbab60b5e0809989eb9aa443130dd991dbe1299",
       "visually_checked": true,
       "visual_check": "No added promotional text or watermarks; original product branding, physical markings and device interface retained.",
-      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching."
+      "processing": "Resized where needed and converted to WebP; no generated content, recolouring or retouching.",
+      "display_bounds": [
+        0,
+        0,
+        1000,
+        705
+      ]
     }
-  ]
+  ],
+  "display_framing": "Measured subject bounds drive CSS framing only; image files and their original checksums are unchanged."
 }

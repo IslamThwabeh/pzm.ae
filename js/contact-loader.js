@@ -328,19 +328,48 @@ function injectWhatsAppFloat(isArabic) {
     + '</div>';
   document.body.appendChild(overlay);
 
+  var focusBeforeModal = null;
+  var bodyOverflowBeforeModal = '';
+  var modalFocusTimer = null;
   function openModal() {
+    if (overlay.classList.contains('open')) return;
+    focusBeforeModal = document.activeElement;
+    bodyOverflowBeforeModal = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
     overlay.classList.add('open');
     var ctaEl = overlay.querySelector('.pzm-wa-cta');
-    if (ctaEl) setTimeout(function () { ctaEl.focus(); }, 60);
+    if (ctaEl) modalFocusTimer = setTimeout(function () { ctaEl.focus(); }, 60);
   }
   function closeModal() {
+    if (!overlay.classList.contains('open')) return;
+    clearTimeout(modalFocusTimer);
     overlay.classList.remove('open');
-    waBtn.focus();
+    document.body.style.overflow = bodyOverflowBeforeModal;
+    var returnTarget = focusBeforeModal && focusBeforeModal.isConnected ? focusBeforeModal : waBtn;
+    returnTarget.focus();
   }
   waBtn.addEventListener('click', openModal);
   overlay.addEventListener('click', function (e) { if (e.target === overlay) closeModal(); });
   overlay.querySelector('.pzm-wa-close').addEventListener('click', closeModal);
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && overlay.classList.contains('open')) closeModal();
+    if (!overlay.classList.contains('open')) return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      closeModal();
+      return;
+    }
+    if (e.key === 'Tab') {
+      var focusable = overlay.querySelectorAll('button, a[href]');
+      var first = focusable[0];
+      var last = focusable[focusable.length - 1];
+      var active = document.activeElement;
+      if (e.shiftKey && (active === first || !overlay.contains(active))) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && (active === last || !overlay.contains(active))) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
   });
 }

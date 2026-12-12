@@ -10,7 +10,7 @@ import xml.etree.ElementTree as ET
 from catalogue_images import ROOT, feed_image, image_markup, select_image
 
 CARD = re.compile(r'<a class="inventory-item"[\s\S]*?</a>')
-report = {"date": "2026-12-11", "pages": {}, "pending": []}
+report = {"date": "2026-12-12", "pages": {}, "pending": []}
 
 for language in ("", "ar/"):
     lang = "ar" if language else "en"
@@ -23,7 +23,11 @@ for language in ("", "ar/"):
             card = match[0]
             name = unescape(re.search(r'<span class="item-name">(.*?)</span>', card)[1])
             photo, note = image_markup(name, "new" if kind == "brand-new" else "used", lang)
-            card = re.sub(r'<img\b[^>]*class="item-thumb"[^>]*>|<span class="item-photo-pending">.*?</span>', lambda _: photo, card, count=1)
+            card = re.sub(
+                r'^(<a\b[^>]*>)[\s\S]*?(?=\s*<div class="item-info">)',
+                lambda m: m[1] + "\n                    " + photo,
+                card, count=1,
+            )
             card = re.sub(r'\s*<span class="item-image-note">.*?</span>', "", card)
             if note:
                 card = re.sub(r'(<span class="item-name">.*?</span>)', lambda m: m[0] + "\n                        " + note, card, count=1)
@@ -78,13 +82,14 @@ feed.write_bytes(ET.tostring(tree.getroot(), encoding="UTF-8", xml_declaration=T
 # CSS is deployed through a new content-hashed copy; do not modify an old hash.
 css = ROOT / "css/inventory.css"
 digest = hashlib.sha256(css.read_bytes()).hexdigest()[:8]
-ref = f"/assets/v20261211/css/inventory-{digest}.css"
+ref = f"/assets/v20261212/css/inventory-{digest}.css"
 hashed = ROOT / ref.lstrip("/")
 hashed.parent.mkdir(parents=True, exist_ok=True)
 hashed.write_bytes(css.read_bytes())
-(ROOT / "assets/v20261211/asset-manifest.json").write_text(
-    json.dumps({"css/inventory.css": ref}, indent=2) + "\n", encoding="utf-8"
-)
+manifest_path = ROOT / "assets/v20261212/asset-manifest.json"
+manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
+manifest["css/inventory.css"] = ref
+manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 for language in ("", "ar/"):
     for kind in ("brand-new", "buy-used"):
         path = ROOT / language / f"services/{kind}.html"
@@ -106,6 +111,6 @@ for kind, condition in (("brand-new", "new"), ("buy-used", "used")):
 held_path.write_text(json.dumps(held, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 report["merchant_items"] = len(channel.findall("item"))
 report["merchant_images_pending"] = len(held)
-(audit / "2026-12-11-review.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+(audit / "2026-12-12-review.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(json.dumps(report["pages"]))
 print("Merchant items:", report["merchant_items"], "; held for exact images:", len(held))

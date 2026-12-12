@@ -4,6 +4,10 @@
 Static HTML website for P Z M Computers & Mobile Phones - Sell New Used PC Build in Al Barsha, Dubai.
 Hosted on GitHub Pages at **pzm.ae**. No server-side rendering or build step for the HTML pages.
 
+Read root `AGENTS.md` and `copilot-instructions.md` for authoritative hosting,
+content, catalogue-photo and shared UI maintenance rules. The 12 December 2026
+audit and regression evidence are in `ops/site-audit/2026-12-12/`.
+
 ## Site Structure
 
 ```
@@ -50,7 +54,7 @@ areas/al-barsha.html
 
 - No server-side headers (HSTS, CSP, etc.) — GitHub Pages restriction.
 - No cache-control headers — GitHub Pages restriction.
-- `rg` (ripgrep) not available in terminal; use workspace search tools or PowerShell.
+- Prefer `rg` for repository searches; use PowerShell when it is unavailable.
 
 ## Performance — Do NOT Attempt
 

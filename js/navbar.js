@@ -338,25 +338,53 @@ function createWhatsAppChannelPopup() {
     });
 }
 
+function updateMenuButton(isOpening) {
+    var button = document.getElementById('hamburger');
+    if (!button) return;
+    var isArabic = (document.documentElement.lang || '').indexOf('ar') === 0;
+    button.setAttribute('aria-expanded', String(isOpening));
+    button.setAttribute('aria-controls', 'navLinks navActions');
+    button.setAttribute('aria-label', isArabic
+        ? (isOpening ? 'إغلاق القائمة' : 'فتح القائمة')
+        : (isOpening ? 'Close navigation' : 'Open navigation'));
+}
+
+function closeMobileMenu(restoreFocus) {
+    var links = document.getElementById('navLinks');
+    var actions = document.getElementById('navActions');
+    var bar = document.querySelector('.navbar-inner');
+    if (links) links.classList.remove('open');
+    if (actions) {
+        actions.classList.remove('open');
+        if (bar && actions.parentNode !== bar) bar.appendChild(actions);
+    }
+    document.querySelectorAll('.nav-dropdown').forEach(function (dropdown) {
+        dropdown.classList.remove('active');
+    });
+    updateMenuButton(false);
+    var button = document.getElementById('hamburger');
+    if (restoreFocus && button) button.focus();
+}
+
 function toggleMenu() {
     var navLinks = document.getElementById('navLinks');
     var navActions = document.getElementById('navActions');
+    if (!navLinks || !navActions) return;
     var isOpening = !navLinks.classList.contains('open');
-
-    navLinks.classList.toggle('open');
-    navActions.classList.toggle('open');
-    var menuButton = document.getElementById('hamburger');
-    if (menuButton) menuButton.setAttribute('aria-expanded', String(isOpening));
-
-    // Move nav-actions to body when open (escapes backdrop-filter containing block)
-    if (isOpening) {
-        document.body.appendChild(navActions);
-    } else {
-        document.querySelector('.navbar-inner').appendChild(navActions);
+    if (!isOpening) {
+        closeMobileMenu(false);
+        return;
     }
+
+    navLinks.classList.add('open');
+    navActions.classList.add('open');
+    updateMenuButton(true);
+    // Move nav-actions to body when open (escapes backdrop-filter containing block).
+    document.body.appendChild(navActions);
 }
 
 document.addEventListener('DOMContentLoaded', function () {
+    updateMenuButton(false);
     addLanguageSwitchLink();
     installContactClickTracking();
     if (isWhatsAppChannelPopupPage() && !wasWhatsAppChannelPopupDismissed()) {
@@ -372,13 +400,18 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Close mobile menu on link click
     var navLinks = document.getElementById('navLinks');
+    document.addEventListener('keydown', function (event) {
+        // Let the topmost dialog handle Escape before closing the navigation.
+        if (document.querySelector('#pzm-wa-overlay.open, #pzm-whatsapp-channel-popup.is-open')) return;
+        if (!event.defaultPrevented && event.key === 'Escape' && navLinks && navLinks.classList.contains('open')) {
+            event.preventDefault();
+            closeMobileMenu(true);
+        }
+    });
     if (navLinks) {
         navLinks.querySelectorAll('a:not(.nav-dropdown-trigger)').forEach(function (link) {
             link.addEventListener('click', function () {
-                document.getElementById('navLinks').classList.remove('open');
-                document.getElementById('navActions').classList.remove('open');
-                var menuButton = document.getElementById('hamburger');
-                if (menuButton) menuButton.setAttribute('aria-expanded', 'false');
+                closeMobileMenu(false);
             });
         });
     }
@@ -398,22 +431,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // Close menus on resize to desktop
     window.addEventListener('resize', function () {
         if (window.innerWidth > 768) {
-            var navLinks = document.getElementById('navLinks');
-            var navActions = document.getElementById('navActions');
-            if (navLinks) navLinks.classList.remove('open');
-            var menuButton = document.getElementById('hamburger');
-            if (menuButton) menuButton.setAttribute('aria-expanded', 'false');
-            if (navActions) {
-                navActions.classList.remove('open');
-                // Return nav-actions to navbar if it was moved to body
-                var navbarInner = document.querySelector('.navbar-inner');
-                if (navActions.parentNode !== navbarInner) {
-                    navbarInner.appendChild(navActions);
-                }
-            }
-            document.querySelectorAll('.nav-dropdown').forEach(function (d) {
-                d.classList.remove('active');
-            });
+            closeMobileMenu(false);
         }
     });
 });

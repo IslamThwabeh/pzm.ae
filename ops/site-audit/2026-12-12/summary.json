@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-12",
+  "live_origin": "https://pzm.ae",
+  "publication_status": "Owner authorized a direct push to main on 2026-12-12 after local validation. This file records pre-release evidence; GitHub Pages deployment is verified separately after pushing.",
+  "primary_pages": [
+    {
+      "path": "/",
+      "title": "P Z M Computers & Mobile Phones - Sell New Used PC Build",
+      "live_status": 200,
+      "local_status": 200
+    },
+    {
+      "path": "/services/index.html",
+      "title": "Phone, Laptop & Device Services Dubai | PZM",
+      "live_status": 200,
+      "local_status": 200
+    },
+    {
+      "path": "/services/brand-new.html",
+      "title": "Brand New Phones, Consoles & Speakers Dubai | PZM",
+      "live_status": 200,
+      "local_status": 200
+    },
+    {
+      "path": "/services/buy-used.html",
+      "title": "Second-Hand Phones & Laptops in Al Barsha | PZM",
+      "live_status": 200,
+      "local_status": 200
+    },
+    {
+      "path": "/iphone-18-pro-dubai.html",
+      "title": "iPhone 18 Pro & Pro Max in Al Barsha | PZM",
+      "live_status": 200,
+      "local_status": 200
+    },
+    {
+      "path": "/services/buy-iphone.html",
+      "title": "Buy iPhone 17 Series in Dubai | PZM",
+      "live_status": 200,
+      "local_status": 200
+    },
+    {
+      "path": "/services/gaming-pc.html",
+      "title": "Custom Gaming PC Builds in Dubai | PZM",
+      "live_status": 200,
+      "local_status": 200
+    },
+    {
+      "path": "/services/macbook-repair-al-barsha.html",
+      "title": "MacBook Repair in Al Barsha, Dubai | PZM",
+      "live_status": 200,
+      "local_status": 200
+    },
+    {
+      "path": "/services/iphone-device-care-al-barsha.html",
+      "title": "iPhone Repair in Al Barsha, Dubai | PZM",
+      "live_status": 200,
+      "local_status": 200
+    },
+    {
+      "path": "/contact-us.html",
+      "title": "Contact PZM Dubai | Al Barsha Electronics",
+      "live_status": 200,
+      "local_status": 200
+    }
+  ],
+  "live_arabic_spot_checks": [
+    "/ar/",
+    "/ar/services/brand-new.html",
+    "/ar/services/buy-used.html",
+    "/ar/services/iphone-device-care-al-barsha.html"
+  ],
+  "local_arabic_spot_checks": [
+    "/ar/",
+    "/ar/services/brand-new.html",
+    "/ar/services/buy-used.html",
+    "/ar/services/iphone-device-care-al-barsha.html",
+    "/ar/services/buy-iphone.html"
+  ],
+  "live_viewport_widths": [
+    1440,
+    390,
+    320
+  ],
+  "local_viewport_widths": [
+    1440,
+    390,
+    768,
+    320
+  ],
+  "internal_destinations_checked": 58,
+  "bad_internal_destinations": [],
+  "local_page_views": 60,
+  "browser": "Playwright Chromium (Chrome channel); mobile emulation, not a physical Safari session.",
+  "local_enquiry_checks": {
+    "modalFocusAfterTab": {
+      "inDialog": true,
+      "tag": "BUTTON",
+      "id": "",
+      "text": "×"
+    },
+    "modalClosesOnEscape": true,
+    "hamburgerLabel": "Open navigation",
+    "menuStillOpenAfterEscape": false,
+    "/services/iphone-device-care-al-barsha.html": {
+      "emptyBlocked": true,
+      "validEnquiry": true
+    },
+    "/services/macbook-repair-al-barsha.html": {
+      "emptyBlocked": true,
+      "validEnquiry": true
+    },
+    "/ar/services/iphone-device-care-al-barsha.html": {
+      "emptyBlocked": true,
+      "validEnquiry": true
+    },
+    "bookingEmptyBlocked": true,
+    "bookingEmptyFeedback": "Please choose an available time slot before continuing.",
+    "bookingValidEnquiry": true,
+    "pickupMinimum": "2026-12-13",
+    "bookingDateMin": "2026-12-13"
+  },
+  "findings": [
+    {
+      "id": "UI-01",
+      "issue": "Unequal visible device sizes caused by different blank margins in manufacturer images.",
+      "status": "Fixed locally with measured CSS framing; original image bytes unchanged."
+    },
+    {
+      "id": "UI-02",
+      "issue": "Floating WhatsApp control obscures catalogue text and prices on mobile.",
+      "status": "Fixed locally by hiding the floating control on narrow inventory layouts; product-specific enquiry links remain."
+    },
+    {
+      "id": "UI-03",
+      "issue": "Tab leaves the open WhatsApp dialog and reaches background content.",
+      "status": "Fixed locally with keyboard focus containment, background scroll locking and focus restoration."
+    },
+    {
+      "id": "UI-04",
+      "issue": "Escape does not close the mobile navigation.",
+      "status": "Fixed locally with focus restoration, correct menu labels and respect for open dialogs."
+    },
+    {
+      "id": "CONTENT-01",
+      "issue": "Dedicated English/Arabic iPhone catalogue has stale prices and unsupported current-stock claims.",
+      "status": "Fixed locally: iPhone 17 Pro Orange 256GB eSIM AED 4700, other unsupported price/stock claims changed to availability enquiries."
+    }
+  ],
+  "known_content_gaps": {
+    "used_listings_without_confirmed_photos": 46,
+    "merchant_items": 17,
+    "merchant_items_pending_images_or_colours": 79
+  }
+}

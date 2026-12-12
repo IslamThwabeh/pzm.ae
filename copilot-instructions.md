@@ -184,6 +184,16 @@ The following facts MUST appear as visible HTML text (not just in schema) on the
 
 If you are unsure about any wording, routing, or schema field, ask the user or reference this file. Do not invent new branding, locations, or service names that conflict with these rules.
 
+🔵 CATALOGUE AND SHARED UI MAINTENANCE — 12 DECEMBER 2026
+
+- Preserve original manufacturer photo bytes and colours. Uneven device sizes come from blank margins inside the source images. `scripts/measure-catalogue-image-bounds.py` records `display_bounds` in the catalogue registry; `scripts/refresh-inventory-images.py` applies those bounds through CSS framing. Inspect the full device after framing; never stretch, recolour or generate substitute product photos.
+- Keep used-device reference-image notices and “Colour to be confirmed” notices visible. Missing used-device photos remain placeholders until a suitable exact-model reference or actual device photo is supplied. A manufacturer-hosted image is not automatically cleared for commercial reuse; retain its source and permission status in the registry.
+- Match confirmed colours exactly. Do not silently substitute a different finish, including mapping an iPhone 16 Pro Gold description to Desert Titanium.
+- Stock imports update the English/Arabic new and used inventory pages. Reconcile prices, colours and availability claims on both dedicated `services/buy-iphone.html` pages separately after each stock update; their descriptive paragraphs are not maintained by the importer. iPhone 18 remains enquiry-only under the existing rules.
+- Shared script changes require matching source files, new content-hashed assets, the asset manifest and every published HTML reference. Current catalogue/UI assets are recorded in `assets/v20261212/asset-manifest.json`. The image refresh script must preserve the manifest's shared JS entries.
+- On narrow inventory layouts, keep the floating WhatsApp control from covering product details; each row already offers an enquiry. Preserve dialog Tab/Shift+Tab containment, scroll locking, Escape dismissal and focus restoration. Mobile-menu Escape must respect an open dialog.
+- Audit scope, findings and regression evidence are recorded in `ops/site-audit/2026-12-12/`. Use the owner-experience, iPhone 18, contact-number, manual-hours and legacy-URL checks before publishing related changes.
+
 🔵 DIRECT GIT PUBLISHING WORKFLOW
 
 When the user explicitly asks to push the current repository changes to `main`, use the repository owner's preferred direct workflow:

@@ -132,22 +132,46 @@ a.inventory-item {
     cursor: pointer;
 }
 
-/* Product thumbnail */
-.item-thumb {
-    width: 96px;
-    height: 112px !important;
-    min-width: 96px;
-    opacity: 1;
+/* Frame the measured device, rather than the manufacturer's empty canvas. */
+.item-photo {
+    --thumb-width: 96px;
+    --thumb-height: 112px;
+    width: var(--thumb-width);
+    height: var(--thumb-height);
+    min-width: var(--thumb-width);
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
     overflow: hidden;
     border-radius: 10px;
-    object-fit: contain;
-    background: rgba(241, 245, 249, 0.8);
-    flex-shrink: 0;
-    display: inline-block !important;
+    background: #fff;
+    border: 1px solid #e8edf1;
     padding: 4px;
 }
 
-a.inventory-item:hover .item-thumb {
+.item-photo-crop {
+    display: block;
+    position: relative;
+    width: min(calc(var(--thumb-width) - 10px), calc((var(--thumb-height) - 10px) * var(--photo-ratio)));
+    aspect-ratio: var(--photo-ratio);
+    flex: 0 0 auto;
+    overflow: hidden;
+}
+
+.item-photo .item-thumb {
+    position: absolute;
+    left: var(--image-left);
+    top: var(--image-top);
+    width: var(--image-width);
+    height: auto !important;
+    max-width: none !important;
+    min-width: 0;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+    display: block;
     opacity: 1;
 }
 
@@ -399,12 +423,14 @@ a.inventory-item:hover .item-whatsapp-hint {
         margin-bottom: 12px;
     }
 
-    .item-thumb {
-        width: 64px;
-        height: 80px !important;
-        min-width: 64px;
-        opacity: 1;
-        padding: 2px;
+    .item-photo {
+        --thumb-width: 72px;
+        --thumb-height: 88px;
+    }
+    .item-photo-pending { flex-basis: 72px; }
+    /* Catalogue rows already open their own product-specific WhatsApp enquiry. */
+    .owner-experience:has(.inventory-list) #pzm-wa-float {
+        display: none !important;
     }
 }
 
@@ -414,17 +440,12 @@ a.inventory-item:hover .item-whatsapp-hint {
     .inventory-hero p { font-size: 1rem; }
     a.inventory-item {
         display: grid;
-        grid-template-columns: 64px minmax(0, 1fr);
+        grid-template-columns: 72px minmax(0, 1fr);
         align-items: start;
         gap: 8px 12px;
         padding: 14px 16px;
     }
-    .item-thumb {
-        width: 64px;
-        height: 80px !important;
-        min-width: 64px;
-    }
-    .item-thumb, .item-photo-pending { grid-column: 1; grid-row: 1 / 3; }
+    .item-photo, .item-photo-pending { grid-column: 1; grid-row: 1 / 3; }
     .item-photo-pending { padding: 10px 0; }
     .item-info, .item-price { grid-column: 2; }
     .item-price { text-align: start; }
