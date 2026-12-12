@@ -6,8 +6,8 @@
       "colour_to_be_confirmed": 8
     },
     "buy-used": {
-      "with_photo": 40,
-      "pending_photo": 46,
+      "with_photo": 39,
+      "pending_photo": 45,
       "colour_to_be_confirmed": 25
     },
     "ar/brand-new": {
@@ -15,8 +15,8 @@
       "colour_to_be_confirmed": 8
     },
     "ar/buy-used": {
-      "with_photo": 40,
-      "pending_photo": 46,
+      "with_photo": 39,
+      "pending_photo": 45,
       "colour_to_be_confirmed": 25
     }
   },
@@ -29,11 +29,6 @@
     {
       "page": "buy-used",
       "name": "iPhone 16 PRO GOLD 256GB BATTERY 89%",
-      "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
-    },
-    {
-      "page": "buy-used",
-      "name": "GOOGLE 7 PRO 128GB",
       "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
     },
     {
@@ -252,6 +247,6 @@
       "reason": "Exact model/finish needs confirmation or an official photograph has not yet been located."
     }
   ],
-  "merchant_items": 17,
-  "merchant_images_pending": 79
+  "merchant_items": 16,
+  "merchant_images_pending": 78
 }

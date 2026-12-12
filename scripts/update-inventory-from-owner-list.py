@@ -1,4 +1,5 @@
 from html import escape
+from collections import defaultdict, deque
 from pathlib import Path
 from urllib.parse import quote
 import re
@@ -241,6 +242,15 @@ priced_products = [p for group in (*brand_groups.values(), *used_groups.values()
 feed_products = [p for p in priced_products if feed_image(p["name"])]
 
 ET.register_namespace("g", "http://base.google.com/ns/1.0")
+# Retained offers must keep their Merchant Center IDs when other stock is removed.
+feed_path = ROOT / "product-feed.xml"
+existing_ids = defaultdict(deque)
+reserved_ids = set()
+if feed_path.exists():
+    for offer in ET.parse(feed_path).getroot().findall("channel/item"):
+        fields = {node.tag.rsplit("}", 1)[-1]: node.text for node in offer}
+        existing_ids[(fields["title"], fields["condition"])].append(fields["id"])
+        reserved_ids.add(fields["id"])
 rss = ET.Element("rss", {"version": "2.0"})
 channel = ET.SubElement(rss, "channel")
 ET.SubElement(channel, "title").text = "P Z M Computers & Mobile Phones - Sell New Used PC Build Inventory"
@@ -252,13 +262,23 @@ def slugify(value):
     return value.strip("-")[:80]
 
 for idx, p in enumerate(priced_products, 1):
-    # Image eligibility must not renumber the remaining inventory's offer IDs.
+    # Image eligibility and stock removals must not renumber retained offers.
     if not feed_image(p["name"]):
         continue
     node = ET.SubElement(channel, "item")
     cond = "new" if p["condition"] == "new" else "used"
     prefix = "Brand-new" if cond == "new" else "Pre-owned"
-    ET.SubElement(node, "{http://base.google.com/ns/1.0}id").text = f"{slugify(p['name'])}-{idx}-{cond}"
+    previous = existing_ids[(p["name"], cond)]
+    if previous:
+        offer_id = previous.popleft()
+    else:
+        sequence = idx
+        offer_id = f"{slugify(p['name'])}-{sequence}-{cond}"
+        while offer_id in reserved_ids:
+            sequence += 1
+            offer_id = f"{slugify(p['name'])}-{sequence}-{cond}"
+        reserved_ids.add(offer_id)
+    ET.SubElement(node, "{http://base.google.com/ns/1.0}id").text = offer_id
     ET.SubElement(node, "{http://base.google.com/ns/1.0}title").text = p["name"]
     description = f"{prefix} {p['name']} available from our Al Barsha store. Confirm current stock before visiting."
     if cond == "used":
