@@ -63,3 +63,25 @@ https://pzm.ae/services/secondhand/,service,redirect,https://pzm.ae/services/buy
 https://pzm.ae/product/prod-mknvxaif-cv1v8g/,product,keep_404,,Retired legacy catalog product with no known exact successor,proposed
 https://pzm.ae/product/prod-mke7jjyb-sokfrf/,product,keep_404,,Retired legacy catalog product with no known exact successor,proposed
 https://pzm.ae/ar/return-policy/,policy,redirect,https://pzm.ae/ar/return-policy.html,Canonical path alias,deployed_verified_pages
+https://pzm.ae/services/accessories/,service,redirect,https://pzm.ae/services/accessories.html,Equivalent canonical destination for documented inbound alias,approved_pages
+https://pzm.ae/services/gaming-pc/,service,redirect,https://pzm.ae/services/gaming-pc.html,Equivalent canonical destination for documented inbound alias,approved_pages
+https://pzm.ae/return-policy/,policy,redirect,https://pzm.ae/return-policy.html,Equivalent canonical destination for documented inbound alias,approved_pages
+https://pzm.ae/blog/used-iphone-trade-in-price-guide-dub-2026/,blog,redirect,https://pzm.ae/blog/used-iphone-trade-in-price-guide-dubai-2026/,Equivalent canonical destination for documented inbound alias,approved_pages
+https://pzm.ae/product/prod-mo4quzkt-96k1wf/,product,keep_404,,No verified equivalent for retired product URL,retired
+https://pzm.ae/product/prod-mnku9nz1-0jms1d/,product,keep_404,,No verified equivalent for retired product URL,retired
+https://pzm.ae/product/prod-mnnyld0a-ejxqds/,product,keep_404,,No verified equivalent for retired product URL,retired
+https://pzm.ae/product/prod-mnnz785s-i7iu13/,product,keep_404,,No verified equivalent for retired product URL,retired
+https://pzm.ae/ar/areas/jumeirah-village.html,area,keep_404,,No verified equivalent for retired area URL,retired
+https://pzm.ae/blog/top-5-iphone-repair-tips/,blog,redirect,https://pzm.ae/blog/top-5-iphone-care-tips/,Equivalent canonical destination for documented inbound alias,approved_pages
+https://pzm.ae/product/prod-mo4qu8e1-r64qrt/,product,keep_404,,No verified equivalent for retired product URL,retired
+https://pzm.ae/product/prod-mo4quujo-8f7u32/,product,keep_404,,No verified equivalent for retired product URL,retired
+https://pzm.ae/product/prod-mnnyleu0-e6x4n1/,product,keep_404,,No verified equivalent for retired product URL,retired
+https://pzm.ae/services/sell-gadgets-dubai-marina.html,service,keep_404,,No verified equivalent for retired service URL,retired
+https://pzm.ae/blog/macbook-repair-or-replace-al-barsha/,blog,keep_404,,No verified equivalent for retired blog URL,retired
+https://pzm.ae/product/prod-mnnz7mm7-a76u51/,product,keep_404,,No verified equivalent for retired product URL,retired
+https://pzm.ae/services/laptop-repair-al-barsha.html,service,keep_404,,No verified equivalent for retired service URL,retired
+https://pzm.ae/services/custom-pc,service,redirect,https://pzm.ae/services/gaming-pc.html,Equivalent canonical destination for documented inbound alias,approved_pages
+https://pzm.ae/services/iphone-repair-al-barsha.html,service,redirect,https://pzm.ae/services/iphone-device-care-al-barsha.html,Equivalent canonical destination for documented inbound alias,approved_pages
+https://pzm.ae/ar/al-barsha.html,area,redirect,https://pzm.ae/ar/areas/al-barsha.html,Equivalent canonical destination for documented inbound alias,approved_pages
+https://pzm.ae/blog/which-iphone-should-you-buy-dubai-2026,blog,keep_404,,No verified equivalent for retired blog URL,retired
+https://pzm.ae/blog/same-day-phone-screen-repair-explained,blog,keep_404,,No verified equivalent for retired blog URL,retired

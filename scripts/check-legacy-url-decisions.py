@@ -54,8 +54,8 @@ def validate_rows(rows: list[dict[str, str]]) -> list[str]:
     errors: list[str] = []
     sources = [row["source_url"].strip() for row in rows]
 
-    if len(rows) != 64:
-        errors.append(f"expected 64 rows, found {len(rows)}")
+    if len(rows) != 86:
+        errors.append(f"expected 86 rows, found {len(rows)}")
 
     duplicates = sorted(url for url, count in Counter(sources).items() if count > 1)
     if duplicates:
@@ -108,6 +108,12 @@ def validate_rows(rows: list[dict[str, str]]) -> list[str]:
             errors.append(f"fallback must be noindex: {fallback_path}")
         if not meta_refresh:
             errors.append(f"fallback must contain a meta refresh: {fallback_path}")
+        if row["status"] == "approved_pages":
+            path = urlparse(row["target_url"]).path
+            for marker in ('content="noindex,follow"', f'content="0;url={path}"',
+                           f'window.location.replace("{path}")', f'<a href="{path}">'):
+                if marker not in body:
+                    errors.append(f"missing {marker} in {fallback_path}")
         if canonical.rstrip("/") != row["target_url"].rstrip("/"):
             errors.append(
                 f"fallback canonical mismatch: {fallback_path} -> {canonical or '(missing)'}"
