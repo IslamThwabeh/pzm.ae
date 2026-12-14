@@ -85,3 +85,26 @@ https://pzm.ae/services/iphone-repair-al-barsha.html,service,redirect,https://pz
 https://pzm.ae/ar/al-barsha.html,area,redirect,https://pzm.ae/ar/areas/al-barsha.html,Equivalent canonical destination for documented inbound alias,approved_pages
 https://pzm.ae/blog/which-iphone-should-you-buy-dubai-2026,blog,keep_404,,No verified equivalent for retired blog URL,retired
 https://pzm.ae/blog/same-day-phone-screen-repair-explained,blog,keep_404,,No verified equivalent for retired blog URL,retired
+https://pzm.ae/services/iphone-battery-replacement-dubai-marina.html,service,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/services/iphone-repair-emirates-hills.html,service,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/services/iphone-repair-al-quoz.html,service,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/services/iphone-repair-jbr.html,service,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/services/gaming-pc-tecom.html,service,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/services/buy-used-jumeirah.html,service,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/services/iphone-repair-jumeirah.html,service,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/services/pc-repair-tecom.html,service,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/areas/jumeirah-village,area,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/product/prod-mntdtsg5-hahmqe,product,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/product/prod-mo4qtqv4-tougpx,product,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/product/prod-mknvt9r4-rcv8iz,product,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/product/prod-mknvlvka-5183je,product,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/product/prod-mknwhpm1-w3ypw6,product,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/product/prod-mo4quof1-0czwtc,product,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/product/prod-mo4qvbfj-cozwar,product,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/product/prod-mo4qvejo-grr2tp,product,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/ar/services/repair.html,service,redirect,https://pzm.ae/ar/services/,Arabic service alias with matching current service information,approved_pages
+https://pzm.ae/ar/services/laptop-repair-al-barsha.html,service,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/ar/services/same-day-screen-repair-al-barsha.html,service,redirect,https://pzm.ae/ar/services/iphone-device-care-al-barsha.html,Arabic service alias with matching current service information,approved_pages
+https://pzm.ae/ar/services/iphone-repair-dubai-marina.html,service,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/ar/services/laptop-repair-al-quoz.html,service,keep_404,,Retired route without an equivalent current destination,retired
+https://pzm.ae/ar/areas/dubai-marina.html,area,keep_404,,Retired route without an equivalent current destination,retired

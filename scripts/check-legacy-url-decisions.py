@@ -54,8 +54,8 @@ def validate_rows(rows: list[dict[str, str]]) -> list[str]:
     errors: list[str] = []
     sources = [row["source_url"].strip() for row in rows]
 
-    if len(rows) != 86:
-        errors.append(f"expected 86 rows, found {len(rows)}")
+    if len(rows) != 109:
+        errors.append(f"expected 109 rows, found {len(rows)}")
 
     duplicates = sorted(url for url, count in Counter(sources).items() if count > 1)
     if duplicates:
