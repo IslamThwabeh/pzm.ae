@@ -114,7 +114,7 @@ for language in ('', 'ar/'):
     navbar_assets = re.findall(r'<script[^>]*src="([^"]*navbar[^\"]+)"', source)
     assert len(navbar_assets) == 1
     assert local_target(navbar_assets[0], ROOT / language / 'index.html').read_bytes() == (ROOT / 'js/navbar.js').read_bytes(), (language, 'Deployed navbar differs from source')
-    for kind, count in [('brand-new', 18), ('buy-used', 84)]:
+    for kind, count in [('brand-new', 17), ('buy-used', 88)]:
         source = (ROOT / language / f'services/{kind}.html').read_text(encoding='utf-8')
         assert source.count('class="inventory-item"') == count, (language, kind)
 
@@ -158,10 +158,16 @@ for language in ('', 'ar/'):
 sitemap = ET.parse(ROOT / 'sitemap.xml')
 locations = [node.text for node in sitemap.findall('.//{*}loc')]
 assert len(locations) == len(set(locations)), 'Duplicate sitemap entries'
+manifest = json.loads((ROOT / 'assets/v20261212/asset-manifest.json').read_text(encoding='utf-8'))
+for asset, deployed in manifest.items():
+    assert (ROOT / asset).read_bytes() == (ROOT / deployed.lstrip('/')).read_bytes(), asset
 for location in locations:
     target = local_target(urlparse(location).path, ROOT / 'index.html')
     assert target.is_file(), ('Sitemap destination missing', location)
     source = target.read_text(encoding='utf-8')
+    for asset in ('js/analytics-consent.js', 'css/analytics-consent.css', 'js/navbar.js'):
+        assert source.count(manifest[asset]) == 1, (location, asset)
+    assert 'googletagmanager.com/gtag/' not in source, ('Unconditional Google tag', location)
     assert not re.search(r'<meta\b[^>]*\bcontent=["\'][^"\']*noindex', source, re.I), location
     assert not re.search(r'<meta\b[^>]*http-equiv=["\']refresh', source, re.I), location
 for route in ('services/macbook-repair-al-barsha.html', 'ar/services/macbook-repair-al-barsha.html', 'ar/services/iphone-device-care-al-barsha.html'):
@@ -176,4 +182,4 @@ homepage = (ROOT / 'index.html').read_text(encoding='utf-8')
 for script in ('navbar', 'contact-loader'):
     deployed = re.search(r'<script[^>]*src="([^"]*/js/' + script + r'(?:-[0-9a-f]{8})?\.js)"', homepage)[1]
     assert (ROOT / f'js/{script}.js').read_bytes() == local_target(deployed, ROOT / 'index.html').read_bytes()
-print('PASS: inventory parity (102 website listings,', len(items), 'merchant items with confirmed images), enquiry-only iPhone 18, channel links, assets, redirects, and', len(locations), 'sitemap targets')
+print('PASS: inventory parity (105 website listings,', len(items), 'merchant items with confirmed images), enquiry-only iPhone 18, channel links, assets, redirects, and', len(locations), 'sitemap targets')

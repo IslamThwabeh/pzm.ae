@@ -37,6 +37,9 @@
 
 
 
+    <!-- Google Analytics (GA4) -->
+    <link rel="stylesheet" href="/assets/v20261212/css/analytics-consent-667c6582.css">
+    <script defer src="/assets/v20261212/js/analytics-consent-ef02eb81.js"></script>
     <link rel="stylesheet" href="/assets/v20260822/css/theme-5d8e6fd1.css" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="/assets/v20260822/css/contact-567cf668.css" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="/assets/v20260822/css/home-0bf6c893.css" media="print" onload="this.media='all'">
@@ -350,18 +353,6 @@
 
     </main>
 
-
-
-    <!-- Google Analytics (GA4) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NSJ08ST3JL"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-NSJ08ST3JL');
-      gtag('config', 'G-KYVRVKG3MZ');
-    </script>
-
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -449,7 +440,7 @@
     }
     </script>
     <!-- ===== SCRIPTS ===== -->
-    <script src="/assets/v20261212/js/navbar-dd31c2de.js" defer></script>
+    <script src="/assets/v20261212/js/navbar-093018de.js" defer></script>
     <script>
         function toggleFaq(button) {
             const item = button.closest('.faq-item');
@@ -790,6 +781,12 @@
                     link_text: 'Book Now',
                     page_path: window.location.pathname
                 });
+                window.gtag('event', 'generate_lead', {
+                    lead_type: 'booking_request',
+                    method: 'WhatsApp',
+                    booking_method: selectedMode,
+                    page_path: window.location.pathname
+                });
             }
             window.open(`https://wa.me/971528026677?text=${encoded}`, '_blank');
         }
@@ -861,5 +858,5 @@
 
     </script>
     <script src="/assets/v20261212/js/contact-loader-dc3423d8.js" defer></script>
-<script src="/js/iphone-18-launch.js" defer></script><script src="/js/owner-experience.js" defer></script></body>
+<script src="/assets/v20261212/js/iphone-18-launch-facf41d6.js" defer></script><script src="/assets/v20261212/js/owner-experience-3e95985a.js" defer></script></body>
 </html>

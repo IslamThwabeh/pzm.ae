@@ -86,14 +86,8 @@ function New-EvergreenGuide {
     <link rel="stylesheet" href="/assets/v20260624/css/contact-567cf668.css">
     <script type="application/ld+json">{{ARTICLE_SCHEMA}}</script>
     <script type="application/ld+json">{{BREADCRUMB_SCHEMA}}</script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NSJ08ST3JL"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-NSJ08ST3JL');
-      gtag('config', 'G-KYVRVKG3MZ');
-    </script>
+    <link rel="stylesheet" href="/assets/v20261212/css/analytics-consent-667c6582.css">
+    <script defer src="/assets/v20261212/js/analytics-consent-ef02eb81.js"></script>
 </head>
 <body>
 {{NAV}}
@@ -116,8 +110,8 @@ function New-EvergreenGuide {
         </article>
         <div id="contact-section"></div>
     </main>
-    <script src="/assets/v20260624/js/navbar-f8082a58.js" defer></script>
-    <script src="/assets/v20260624/js/contact-loader-55317b9e.js" defer></script>
+    <script src="/assets/v20261212/js/navbar-093018de.js" defer></script>
+    <script src="/assets/v20261212/js/contact-loader-dc3423d8.js" defer></script>
 </body>
 </html>
 '@

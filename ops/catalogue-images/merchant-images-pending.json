@@ -1,11 +1,5 @@
 [
   {
-    "name": "IPAD PRO M5 WIFI 256GB 11inch",
-    "condition": "new",
-    "price": "4,300 AED",
-    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
-  },
-  {
     "name": "Samsung A56 5G 128GB/8GB",
     "condition": "new",
     "price": "1,350 AED",
@@ -48,15 +42,15 @@
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
-    "name": "iPhone 16 PRO MAX GOLD 512GB BATTERY 94%",
+    "name": "iPhone 17 PRO BLUE 256GB BATTERY 100%",
     "condition": "used",
-    "price": "2,350 AED",
+    "price": "3,200 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
-    "name": "iPhone 16 PRO GOLD 256GB BATTERY 89%",
+    "name": "iPhone 16 PRO MAX GOLD 512GB BATTERY 94%",
     "condition": "used",
-    "price": "2,200 AED",
+    "price": "2,350 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
@@ -87,6 +81,12 @@
     "name": "iPhone 15 PRO 512 GB BATTERY 80%",
     "condition": "used",
     "price": "2,500 AED",
+    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
+  },
+  {
+    "name": "iPhone 14 PRO 256GB BATTERY 78%",
+    "condition": "used",
+    "price": "1,750 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
@@ -132,12 +132,6 @@
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
-    "name": "Samsung S22 128 GB",
-    "condition": "used",
-    "price": "1,050 AED",
-    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
-  },
-  {
     "name": "SAMSUNG A56 RAM 8GB SSD 256GB",
     "condition": "used",
     "price": "1,100 AED",
@@ -153,6 +147,18 @@
     "name": "Gaming LENOVO LAPTOP AMD RYZEN 5600H 16GB/SSD 480GB GPU: 3050",
     "condition": "used",
     "price": "2,400 AED",
+    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
+  },
+  {
+    "name": "Gaming LAPTOP ROG ZEPHYRUS i7 9TH GEN 16GB/SSD 480GB GPU 2060",
+    "condition": "used",
+    "price": "2,150 AED",
+    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
+  },
+  {
+    "name": "MacBook AIR M5 16GB / 512GB BATTERY 100%",
+    "condition": "used",
+    "price": "4,300 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {

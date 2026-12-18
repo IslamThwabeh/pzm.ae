@@ -19,6 +19,7 @@
         window.gtag('event', 'select_item', { items: [{ item_name: model }] });
         window.gtag('event', 'generate_lead', {
           item_name: model,
+          lead_type: 'product_enquiry',
           method: 'WhatsApp',
           page_path: window.location.pathname
         });

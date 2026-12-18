@@ -52,6 +52,8 @@ def split_price(raw):
 
 
 def clean_name(raw):
+    raw = re.sub(r"(?i)\b(\d+)GBGB\b", r"\1GB", raw)
+    raw = re.sub(r"(?i)\bBATTER(?=\s+\d+%)", "BATTERY", raw)
     name = re.sub(r"(?<!\d)00\d{5,}\b", " ", raw)
     name = re.sub(r"(?i)\bnever\s+fix(?:ed|befofe|beford|before)?\s*(?:before|befor|beford|befofe)?\b", " ", name)
     name = re.sub(r"(?i)\bnew battery\b", "new battery", name)
@@ -158,8 +160,11 @@ def replace_section(source, section_id, cards_html):
 
 
 def normalize_item(raw, condition, href):
+    # Owner confirmed the capacity of this specific unit on 18 December.
     name_part, price = split_price(raw)
     name = clean_name(name_part)
+    if name == "iPhone 14 PRO 26GB BATTERY 78%" and price == 1750:
+        name = "iPhone 14 PRO 256GB BATTERY 78%"
     if name.startswith("Gaming PC AMD Ryzen i5 7th GEN "):
         # Contradictory CPU wording in the 20 November owner list: omit it
         # as agreed by the owner; retain the supplied GPU/RAM.
@@ -214,8 +219,11 @@ brand_groups = {
 for rel in ("services/brand-new.html", "ar/services/brand-new.html"):
     path = ROOT / rel
     source = path.read_text(encoding="utf-8")
-    source = source.replace('class="inventory-category-title">Brand New iPhones</h2>', 'class="inventory-category-title">Brand New iPhones &amp; iPads</h2>')
-    source = source.replace('class="inventory-category-title">هواتف iPhone جديدة</h2>', 'class="inventory-category-title">هواتف iPhone وأجهزة iPad جديدة</h2>')
+    has_ipad = any(re.match(r"(?i)^ipad\b", p["name"]) for p in brand_iphones)
+    for phones, both in (("Brand New iPhones", "Brand New iPhones &amp; iPads"),
+                         ("هواتف iPhone جديدة", "هواتف iPhone وأجهزة iPad جديدة")):
+        old, new = (phones, both) if has_ipad else (both, phones)
+        source = source.replace(f'category-title">{old}</h2>', f'category-title">{new}</h2>')
     for section_id, products in brand_groups.items():
         source = replace_section(source, section_id, "\n".join(card(p, "ar" if rel.startswith("ar/") else "en") for p in products))
     path.write_text(source, encoding="utf-8", newline="\n")
@@ -249,7 +257,8 @@ reserved_ids = set()
 if feed_path.exists():
     for offer in ET.parse(feed_path).getroot().findall("channel/item"):
         fields = {node.tag.rsplit("}", 1)[-1]: node.text for node in offer}
-        existing_ids[(fields["title"], fields["condition"])].append(fields["id"])
+        title = re.sub(r"\bBATTER(?=\s+\d+%)", "BATTERY", fields["title"])
+        existing_ids[(title, fields["condition"])].append(fields["id"])
         reserved_ids.add(fields["id"])
 rss = ET.Element("rss", {"version": "2.0"})
 channel = ET.SubElement(rss, "channel")

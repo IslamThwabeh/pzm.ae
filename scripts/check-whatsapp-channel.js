@@ -10,6 +10,8 @@ async (page) => {
       await page.evaluate(() => sessionStorage.removeItem('pzm_whatsapp_channel_popup_dismissed'));
       const url = origin + (language === 'ar' ? '/ar/' : '/');
       await page.goto(url, { waitUntil: 'domcontentloaded' });
+      const essential = page.locator('#pzm-consent button[value="deny"]');
+      if (await essential.isVisible()) await essential.click();
       const dialog = page.locator('#pzm-whatsapp-channel-popup.is-open');
       await dialog.waitFor({ state: 'visible', timeout: 8000 });
       if (await dialog.count() !== 1) throw new Error('Expected exactly one channel popup');

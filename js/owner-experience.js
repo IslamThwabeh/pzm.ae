@@ -12,8 +12,8 @@
         : 'Hi, I need ' + device + ' repair. Model: ' + values.get('model') + '. Issue: ' + values.get('issue') + '. Please explain the assessment, price, estimated timing and warranty.';
       var href = 'https://wa.me/971528026677?text=' + encodeURIComponent(message + ' (via pzm.ae)');
       if (typeof window.gtag === 'function') {
-        window.gtag('event', 'pzm_whatsapp_click', { event_category: 'engagement', event_label: href, page_path: location.pathname });
-        window.gtag('event', 'generate_lead', { service: device + ' Repair', method: 'WhatsApp', page_path: location.pathname });
+        window.gtag('event', 'pzm_whatsapp_click', { event_category: 'engagement', event_label: 'service_enquiry', page_path: location.pathname });
+        window.gtag('event', 'generate_lead', { lead_type: 'service_enquiry', service: device + ' Repair', method: 'WhatsApp', page_path: location.pathname });
       }
       window.open(href, '_blank', 'noopener,noreferrer');
     });
@@ -23,7 +23,7 @@
       if (typeof window.gtag !== 'function') return;
       var item = { item_name: link.getAttribute('data-model'), item_variant: link.getAttribute('data-variant') };
       window.gtag('event', 'select_item', { items: [item] });
-      window.gtag('event', 'generate_lead', { item_name: item.item_name, method: 'WhatsApp', page_path: location.pathname });
+      window.gtag('event', 'generate_lead', { lead_type: 'product_enquiry', item_name: item.item_name, method: 'WhatsApp', page_path: location.pathname });
     });
   });
 })();

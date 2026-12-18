@@ -1,7 +1,9 @@
 """Refresh catalogue photography without changing stock names, prices or IDs."""
 from collections import Counter
+from datetime import date
 from html import unescape
 from pathlib import Path
+import argparse
 import hashlib
 import json
 import re
@@ -10,7 +12,10 @@ import xml.etree.ElementTree as ET
 from catalogue_images import ROOT, feed_image, image_markup, select_image
 
 CARD = re.compile(r'<a class="inventory-item"[\s\S]*?</a>')
-report = {"date": "2026-12-12", "pages": {}, "pending": []}
+parser = argparse.ArgumentParser()
+parser.add_argument("--date", type=date.fromisoformat, default=date.today())
+review_date = parser.parse_args().date.isoformat()
+report = {"date": review_date, "pages": {}, "pending": []}
 
 for language in ("", "ar/"):
     lang = "ar" if language else "en"
@@ -111,6 +116,6 @@ for kind, condition in (("brand-new", "new"), ("buy-used", "used")):
 held_path.write_text(json.dumps(held, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 report["merchant_items"] = len(channel.findall("item"))
 report["merchant_images_pending"] = len(held)
-(audit / "2026-12-12-review.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+(audit / f"{review_date}-review.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(json.dumps(report["pages"]))
 print("Merchant items:", report["merchant_items"], "; held for exact images:", len(held))

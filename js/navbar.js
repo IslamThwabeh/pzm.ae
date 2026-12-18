@@ -88,12 +88,6 @@ function addLanguageSwitchLink() {
 function pushGaEvent(eventName, payload) {
     if (typeof window.gtag === 'function') {
         window.gtag('event', eventName, payload);
-        return;
-    }
-
-    if (Array.isArray(window.dataLayer)) {
-        var fallbackPayload = Object.assign({ event: eventName }, payload || {});
-        window.dataLayer.push(fallbackPayload);
     }
 }
 
@@ -105,6 +99,10 @@ function classifyContactHref(href) {
     var normalizedHref = href.toLowerCase();
     if (normalizedHref.indexOf('tel:') === 0) {
         return 'phone';
+    }
+
+    if (normalizedHref.startsWith('https://maps.app.goo.gl/')) {
+        return 'directions';
     }
 
     if (normalizedHref.indexOf('wa.me/') !== -1 || normalizedHref.indexOf('whatsapp.com/') !== -1) {
@@ -137,18 +135,27 @@ function installContactClickTracking() {
             return;
         }
 
-        var href = anchor.href || rawHref;
-        var label = (anchor.textContent || '').replace(/\s+/g, ' ').trim();
+        var product = anchor.querySelector('.item-name');
+        var model = product ? product.textContent.trim() : anchor.getAttribute('data-iphone-model');
         var isChannelLink = anchor.hasAttribute('data-whatsapp-channel-link');
         var eventName = isChannelLink
             ? 'pzm_whatsapp_channel_click'
-            : (contactType === 'whatsapp' ? 'pzm_whatsapp_click' : 'pzm_call_click');
+            : { whatsapp: 'pzm_whatsapp_click', phone: 'pzm_call_click', directions: 'pzm_directions_click' }[contactType];
         pushGaEvent(eventName, {
             event_category: 'engagement',
-            event_label: isChannelLink ? (anchor.getAttribute('data-channel-placement') || 'sitewide') : href,
-            link_text: label.slice(0, 120),
+            event_label: isChannelLink ? (anchor.getAttribute('data-channel-placement') || 'sitewide') : (model ? 'product' : contactType),
             page_path: window.location.pathname
         });
+        if (model && contactType === 'whatsapp' && !isChannelLink) {
+            var item = { item_name: model.slice(0, 100) };
+            pushGaEvent('select_item', { items: [item] });
+            pushGaEvent('generate_lead', {
+                item_name: item.item_name,
+                method: 'WhatsApp',
+                lead_type: 'product_enquiry',
+                page_path: window.location.pathname
+            });
+        }
     }, true);
 }
 
@@ -226,6 +233,7 @@ function installWhatsAppChannelPopupStyles() {
 }
 
 function createWhatsAppChannelPopup() {
+    if (document.querySelector('#pzm-consent:not([hidden]), #pzm-wa-overlay.open')) return;
     if (!isWhatsAppChannelPopupPage() || wasWhatsAppChannelPopupDismissed() || document.getElementById('pzm-whatsapp-channel-popup')) {
         return;
     }
