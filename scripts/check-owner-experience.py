@@ -17,6 +17,9 @@ PAGES = [
     'services/macbook-repair-al-barsha.html', 'ar/services/macbook-repair-al-barsha.html',
     'services/index.html', 'ar/services/index.html',
     'services/brand-new.html', 'ar/services/brand-new.html', 'services/buy-used.html', 'ar/services/buy-used.html',
+    'services/gaming-pc.html', 'ar/services/gaming-pc.html',
+    'services/accessories.html', 'ar/services/accessories.html',
+    'services/sell-gadgets.html', 'ar/services/sell-gadgets.html',
 ]
 
 
@@ -41,6 +44,12 @@ class Page(HTMLParser):
             self.links.append(a.get('href', ''))
         if tag in ('img', 'script') and a.get('src'):
             self.assets.append(a['src'])
+        if tag == 'img' and a.get('srcset'):
+            for candidate in a['srcset'].split(','):
+                self.assets.append(candidate.strip().split()[0])
+        if tag == 'meta' and (a.get('property') == 'og:image' or a.get('name') == 'twitter:image'):
+            if a.get('content', '').startswith('https://pzm.ae/'):
+                self.assets.append(urlparse(a['content']).path)
         if tag == 'link':
             if a.get('rel') == 'stylesheet':
                 self.assets.append(a['href'])
@@ -97,7 +106,14 @@ for name in PAGES:
 for language in ('', 'ar/'):
     source = (ROOT / language / 'index.html').read_text(encoding='utf-8')
     tiles = re.findall(r'<a class="retail-tile(?: selling-tile)?"[\s\S]*?</a>', source)
-    assert len(tiles) == 8
+    hero = re.search(r'<section class="storefront showcase">([\s\S]*?)</section>', source)[1]
+    assert re.findall(r'href="([^"]+)"', hero) == [
+        f'/{language}services/brand-new.html', f'/{language}services/buy-used.html'
+    ]
+    assert len(tiles) == 6
+    for pos, service in [(1, 'iphone-device-care-al-barsha'), (2, 'macbook-repair-al-barsha'), (5, 'gaming-pc')]:
+        assert f'href="/{language}services/{service}.html"' in tiles[pos]
+    assert source.count('fetchpriority="high"') == 1 and 'fetchpriority="high"' in hero
     assert f'href="/{language}iphone-18-pro-dubai.html"' in tiles[0]
     selling_tiles = [tile for tile in tiles if 'class="retail-tile selling-tile"' in tile]
     assert len(selling_tiles) == 2

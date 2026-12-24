@@ -1,0 +1,130 @@
+/* Photography and navigation for the bilingual retail pages. */
+.storefront, .storefront-section {
+  --ink: #102040;
+  --blue: #1c4ec5;
+  color: var(--ink);
+}
+.storefront {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  align-items: center;
+  width: min(1200px, 100% - 48px);
+  margin: 24px auto 32px;
+  border-radius: 18px;
+  background: linear-gradient(115deg, #eff5ff, #faf8ff 58%, #f1f4ff);
+  overflow: hidden;
+  text-align: start;
+}
+.storefront-copy { padding: clamp(22px, 3vw, 44px); }
+.storefront h1 {
+  color: var(--ink);
+  font-size: clamp(30px, 3.1vw, 42px);
+  line-height: 1.12;
+  letter-spacing: -.035em;
+  margin: 0;
+  text-wrap: balance;
+}
+.showcase h1 { font-size: clamp(34px, 4vw, 52px); }
+[dir="rtl"] .storefront h1 { letter-spacing: 0; line-height: 1.4; }
+.storefront p { color: #35476a; font-size: 16px; line-height: 1.6; margin: 12px 0 0; }
+.storefront .storefront-location { font-size: 14px; font-weight: 650; color: #2151aa; margin: 0 0 12px; }
+.storefront-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.storefront-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 17px;
+  border: 1px solid var(--blue);
+  border-radius: 9px;
+  min-height: 46px;
+  background: var(--blue);
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.storefront-actions a + a { background: white; color: #1641aa; border-color: #9db4e6; }
+.storefront-actions a:hover { background: #113794; color: white; }
+.storefront-actions a:focus-visible { outline: 3px solid #047561; outline-offset: 3px; }
+.retail-art { position: relative; overflow: hidden; border-radius: 14px; }
+.retail-art img { display: block; width: 100%; height: auto; }
+.storefront > .retail-art { border-radius: 0; }
+.storefront-section .retail-heading h2 { color: var(--ink); font-size: 24px; }
+.storefront-section .retail-heading a, .storefront-section .retail-extra a,
+.storefront-section .retail-tile-foot { color: #1947b1; }
+.storefront-section .retail-tile { border-color: #dae2f2; border-radius: 15px; text-decoration: none; }
+.storefront-section .retail-tile:hover { border-color: var(--blue); box-shadow: 0 6px 18px #22388015; }
+.storefront-section .retail-tile h3 { color: var(--ink); }
+.retail-tile .retail-art { aspect-ratio: 8 / 5; border-radius: 0; }
+.retail-tile .retail-art img { object-fit: cover; height: 100%; }
+.retail-tile .art-model img { object-fit: contain; background: black; }
+.storefront-section .retail-extra { padding-top: 20px; }
+.storefront-section .retail-tile-foot span:first-child { overflow-wrap: anywhere; }
+
+/* The supplied designs have captions above the hardware at the left.
+   Keep that corner outside the visible artwork in both reading directions. */
+.art-macbook-care::after, .art-gaming-pc::after,
+.art-phone-trade::after, .art-device-range::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(165deg, #f1f2f8 0 21%, transparent 25%);
+}
+.art-phone-trade::after { background: linear-gradient(163deg, #f2f2fa 0 23%, transparent 26%); }
+.art-gaming-pc::after { background: linear-gradient(167deg, #f3f6fa 0 21%, transparent 25%); }
+.art-device-range::after { background: radial-gradient(ellipse 64% 22% at 18% 0, #f5f6fc 0 80%, transparent); }
+
+.storefront.compact { grid-template-columns: 1fr 30%; margin-block: 16px; }
+.compact .storefront-copy { padding: 22px 30px; }
+.compact h1 { font-size: clamp(23px, 2.4vw, 32px); }
+.compact p { font-size: 15px; margin-top: 7px; }
+.compact a { color: #1844a9; font-weight: 650; }
+.compact .art-model { background: black; }
+.compact .art-model img { object-fit: contain; aspect-ratio: 1.6; }
+.store-visit { display: grid; grid-template-columns: 1fr 30%; gap: 30px; align-items: center; }
+.store-visit img { width: 100%; height: auto; aspect-ratio: .88; object-fit: cover; object-position: left; border-radius: 14px; }
+.service-description .retail-art { max-width: 380px; margin: 18px 0; }
+@media (max-width: 760px) {
+  .storefront { grid-template-columns: minmax(0, 1fr); width: calc(100% - 32px); margin: 16px auto 22px; }
+  .storefront-copy { padding: 20px; }
+  .storefront h1 { font-size: clamp(26px, 7.6vw, 34px); }
+  .storefront p { font-size: 14px; margin-top: 9px; }
+  .storefront .storefront-location { margin-bottom: 7px; font-size: 12px; }
+  .storefront-actions { margin-top: 16px; gap: 8px; }
+  .storefront-actions a { font-size: 14px; padding: 10px 12px; }
+  .storefront-section .retail-heading { align-items: center; }
+  .storefront-section .retail-heading h2 { font-size: 19px; }
+  .storefront-section .retail-tile-copy { padding: 10px; }
+  .storefront-section .retail-tile h3 { font-size: 15px; }
+  .storefront-section .retail-tile-foot { gap: 3px; }
+  .storefront-section .retail-extra { padding-inline-end: 60px; }
+  .compact .storefront-copy { padding: 14px; }
+  .compact h1 { font-size: 21px; }
+  .compact p { font-size: 13px; }
+  .store-visit { grid-template-columns: 1fr; gap: 14px; }
+  .store-visit img { max-width: 360px; justify-self: center; }
+}
+@media (max-width: 390px) {
+  .storefront-actions a { font-size: 13px; padding-inline: 10px; }
+  .storefront-section .retail-heading h2 { max-width: 70%; }
+}
+
+/* The long business name also needs room on the older service navigation. */
+.store-service { background: #fff; }
+.store-service .navbar { background: white; border-color: #dae2f2; }
+.store-service .navbar .logo { width: 242px; max-width: calc(100% - 48px); font-size: 13px; line-height: 1.4; letter-spacing: 0; }
+.store-service .nav-links { gap: 16px; }
+.navbar .logo-pzm { direction: ltr; unicode-bidi: isolate; }
+.navbar .btn-signup { background: #047558; color: white; }
+.navbar .btn-signup:hover { background: #075540; }
+@media (min-width: 769px) and (max-width: 1100px) {
+  .store-service .navbar .logo { width: 185px; font-size: 11px; }
+  .store-service .nav-links { gap: 10px; }
+  .store-service .nav-actions .btn-login { display: none; }
+}
+@media (max-width: 768px) {
+  .store-service .navbar { padding: 0 16px; }
+  .store-service .navbar .logo { font-size: 11px; }
+  .store-service .nav-links.open { gap: 0; }
+}
