@@ -1,5 +1,5 @@
 // Import blog posts data
-import { blogPosts, postJourneys, formatBlogDate, getBlogPostHref, isStaticBlogPost } from '/assets/v20260822/js/blog-d50eb97a.js';
+import { blogPosts, postJourneys, formatBlogDate, getBlogPostHref, isStaticBlogPost } from '/assets/v20261212/js/blog-32907191.js';
 
 function setMetaContent(id, value) {
     const element = document.getElementById(id);
@@ -161,17 +161,17 @@ function displayBlogPost() {
     }
 
     const post = findPostBySlug(slug);
-    
+
     if (!post) {
         window.location.href = '/blog.html';
         return;
     }
-    
+
     const postContent = document.getElementById('post-content');
     updateBlogPostMetadata(post, slug);
     const publishedLabel = formatBlogDate(post.date);
     const postMeta = publishedLabel ? `<p class="blog-post-meta">Published ${publishedLabel}</p>` : '';
-    
+
     postContent.innerHTML = `
         <img src="${post.image_url}" alt="${post.title}" class="blog-post-image" fetchpriority="high" decoding="async" loading="eager">
         <div class="blog-post-content">

@@ -60,9 +60,12 @@ function normalizePathname(pathname) {
 function getLanguageSwitchConfig() {
     var pathname = normalizePathname(window.location.pathname);
     var isArabicPage = document.documentElement.getAttribute('lang') === 'ar' || pathname === '/ar/' || pathname.indexOf('/ar/') === 0;
+    var targetLanguage = isArabicPage ? 'en' : 'ar-AE';
+    var alternate = document.querySelector('link[rel="alternate"][hreflang="' + targetLanguage + '"][href^="https://pzm.ae/"]');
+    var pairedPath = alternate ? new URL(alternate.href).pathname : null;
 
     return {
-        href: LANGUAGE_SWITCH_ROUTES[pathname] || (isArabicPage ? '/' : '/ar/'),
+        href: LANGUAGE_SWITCH_ROUTES[pathname] || pairedPath || (isArabicPage ? '/' : '/ar/'),
         label: isArabicPage ? 'English' : 'العربية',
         lang: isArabicPage ? 'en' : 'ar',
         dir: isArabicPage ? 'ltr' : 'rtl'
@@ -141,11 +144,18 @@ function installContactClickTracking() {
         var eventName = isChannelLink
             ? 'pzm_whatsapp_channel_click'
             : { whatsapp: 'pzm_whatsapp_click', phone: 'pzm_call_click', directions: 'pzm_directions_click' }[contactType];
-        pushGaEvent(eventName, {
+        var engagement = {
             event_category: 'engagement',
             event_label: isChannelLink ? (anchor.getAttribute('data-channel-placement') || 'sitewide') : (model ? 'product' : contactType),
             page_path: window.location.pathname
-        });
+        };
+        // Only report the fixed category, never the WhatsApp URL or message.
+        var valuation = anchor.getAttribute('data-valuation');
+        if (eventName === 'pzm_whatsapp_click' && ['pc', 'phone', 'device'].indexOf(valuation) !== -1) {
+            engagement.event_label = 'valuation_' + valuation;
+            engagement.page_language = document.documentElement.lang;
+        }
+        pushGaEvent(eventName, engagement);
         if (model && contactType === 'whatsapp' && !isChannelLink) {
             var item = { item_name: model.slice(0, 100) };
             pushGaEvent('select_item', { items: [item] });
