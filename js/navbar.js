@@ -115,6 +115,13 @@ function classifyContactHref(href) {
     return null;
 }
 
+function repairEventLabel(element) {
+    var scope = element.closest('[data-repair]');
+    var category = scope && scope.getAttribute('data-repair');
+    return ['device', 'phone', 'iphone', 'laptop', 'macbook', 'pc', 'gaming_pc', 'playstation'].indexOf(category) >= 0
+        ? 'repair_' + category : null;
+}
+
 function installContactClickTracking() {
     if (window.__pzmContactTrackingInstalled) {
         return;
@@ -153,6 +160,11 @@ function installContactClickTracking() {
         var valuation = anchor.getAttribute('data-valuation');
         if (eventName === 'pzm_whatsapp_click' && ['pc', 'phone', 'device'].indexOf(valuation) !== -1) {
             engagement.event_label = 'valuation_' + valuation;
+            engagement.page_language = document.documentElement.lang;
+        }
+        var repair = repairEventLabel(anchor);
+        if (repair && (eventName === 'pzm_whatsapp_click' || eventName === 'pzm_call_click')) {
+            engagement.event_label = repair;
             engagement.page_language = document.documentElement.lang;
         }
         pushGaEvent(eventName, engagement);

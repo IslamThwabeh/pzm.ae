@@ -23,6 +23,13 @@ PAGES = [
 ]
 
 
+for prefix in ('', 'ar/'):
+    for category in ('device', 'mobile-phone', 'laptop', 'desktop-pc', 'gaming-pc', 'playstation'):
+        PAGES.append(f'{prefix}services/{category}-care-al-barsha.html')
+    for slug in ('laptop-not-charging-al-barsha', 'ps5-no-signal-dubai'):
+        PAGES.append(f'{prefix}blog/{slug}/index.html')
+
+
 class Page(HTMLParser):
     def __init__(self, source):
         super().__init__()

@@ -12,8 +12,16 @@
         : 'Hi, I need ' + device + ' repair. Model: ' + values.get('model') + '. Issue: ' + values.get('issue') + '. Please explain the assessment, price, estimated timing and warranty.';
       var href = 'https://wa.me/971528026677?text=' + encodeURIComponent(message + ' (via pzm.ae)');
       if (typeof window.gtag === 'function') {
-        window.gtag('event', 'pzm_whatsapp_click', { event_category: 'engagement', event_label: 'service_enquiry', page_path: location.pathname });
-        window.gtag('event', 'generate_lead', { lead_type: 'service_enquiry', service: device + ' Repair', method: 'WhatsApp', page_path: location.pathname });
+        window.gtag('event', 'pzm_whatsapp_click', {
+          event_category: 'engagement',
+          event_label: repairEventLabel(form) || 'service_enquiry',
+          page_language: document.documentElement.lang,
+          page_path: location.pathname
+        });
+        window.gtag('event', 'generate_lead', {
+          lead_type: 'service_enquiry', service: device + ' Repair', method: 'WhatsApp',
+          page_path: location.pathname, page_language: document.documentElement.lang
+        });
       }
       window.open(href, '_blank', 'noopener,noreferrer');
     });

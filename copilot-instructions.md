@@ -54,6 +54,19 @@ amounts in visible content, metadata, WhatsApp messages, analytics, or schema.
 Exclude them from the merchant feed until an approved stable price is provided;
 do not publish an invalid or zero-price offer. Other device prices are unchanged.
 
+## Owner-approved device repairs (2026-12-30)
+
+The owner approved English and Arabic website repair wording, SEO, articles,
+navigation, structured data and enquiries for iPhone, Samsung and other Android
+phones, all laptop brands including MacBook, desktop and gaming PCs, PS4, PS5
+and controllers. This extends the October exception and takes precedence over
+the repair wording restriction below. Use Al Barsha, Dubai for the one store.
+Keep existing canonical URLs and use care slugs for new pages. Keep documented
+legacy redirects intact. The initial assessment is free. Completed repairs
+include a 30-day limited warranty for supplied parts and related workmanship,
+separate from the 6-month warranty on pre-owned devices. Explain any further
+charges before approval. Do not promise prices, timing or parts availability.
+
 ## Owner-approved iPhone and MacBook repair exception (2026-10-03)
 
 The business owner explicitly approved iPhone Repair and MacBook Repair pages,
