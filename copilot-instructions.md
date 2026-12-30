@@ -195,6 +195,14 @@ If you are unsure about any wording, routing, or schema field, ask the user or r
 - On narrow inventory layouts, keep the floating WhatsApp control from covering product details; each row already offers an enquiry. Preserve dialog Tab/Shift+Tab containment, scroll locking, Escape dismissal and focus restoration. Mobile-menu Escape must respect an open dialog.
 - Audit scope, findings and regression evidence are recorded in `ops/site-audit/2026-12-12/`. Use the owner-experience, iPhone 18, contact-number, manual-hours and legacy-URL checks before publishing related changes.
 
+## Selling and valuation guidance (confirmed 25 December 2026)
+
+- The store buys complete gaming PCs, custom desktops, gaming laptops and standalone components including GPUs, CPUs and RAM. It accepts damaged devices for assessment. Payment is immediate after inspection and agreement on the offer. Avoid guaranteed values or offers before inspection.
+- Keep direct phone and PC WhatsApp enquiries on both homepages and link to the valuation checklist on the matching language's `services/sell-gadgets.html#valuation`. The Dubai page covers the selling process. The Al Barsha page covers the store visit.
+- The bilingual iPhone trade-in guides explain valuation factors. Do not restore old estimates or treat catalogue selling prices as buyback quotes. Use dated owner-approved values if supplied.
+- With analytics consent, valuation links emit `pzm_whatsapp_click` with `event_label` set to `valuation_pc`, `valuation_phone` or `valuation_device`, plus `page_path` and `page_language`. Keep message text and WhatsApp URLs out of analytics. Test with `scripts/check-valuations.js` and `scripts/check-consent.js` on a local preview.
+- For stock changes, check examples in buyer guides as well as both dedicated iPhone pages. Record counts in the dated `ops/inventory-updates/` notes and reconcile the expected counts in `scripts/check-owner-experience.py` against the supplied list.
+
 🔵 DIRECT GIT PUBLISHING WORKFLOW
 
 When the user explicitly asks to push the current repository changes to `main`, use the repository owner's preferred direct workflow:

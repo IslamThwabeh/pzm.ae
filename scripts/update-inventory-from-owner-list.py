@@ -66,10 +66,17 @@ def clean_name(raw):
     name = re.sub(r"(?i)\bmackbook\b", "MacBook", name)
     name = re.sub(r"(?i)\brayzen\b", "Ryzen", name)
     name = re.sub(r"(?i)\bglod\b", "Gold", name)
+    name = re.sub(r"(?i)\borang\b", "ORANGE", name)
+    name = re.sub(r"(?i)\bcycle\s+(\d+)\s+times?\b", r"(\1 cycles)", name)
+    name = re.sub(r"(?i)\bapple\s*care\+\s+(\d{1,2})/([a-z]{3})/(\d{4})\b",
+                  lambda m: f"AppleCare+ {m[1]} {m[2].title()} {m[3]}", name)
+    # Preserve the existing offer titles when the stock sheet uses shorthand.
+    name = re.sub(r"(?i)\bphysical sim\b", "physical SIM", name)
+    name = re.sub(r"(?i)\bgc\s*/\s*bt\b", "GC / BT", name)
     name = re.sub(r"(?i)\bphyscal\b", "Physical", name)
     name = re.sub(r"(?i)\bopne box\b", "Open Box", name)
     name = re.sub(r"(?i)\bdisplay chaing\b", "display changed", name)
-    name = re.sub(r"(?i)\b(?:refubish|refurbish)\b", "refurbished", name)
+    name = re.sub(r"(?i)\b(?:ref|refubish|refurbish)\b", "refurbished", name)
     name = re.sub(r"(?i)\bwithbox\b", "with box", name)
     name = re.sub(r"(?i)\bfringer print\b", "fingerprint", name)
     name = re.sub(r"(?i)\bGUP\b", "GPU", name)

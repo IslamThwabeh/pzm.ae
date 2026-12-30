@@ -42,21 +42,15 @@
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
-    "name": "iPhone 17 PRO BLUE 256GB BATTERY 100%",
-    "condition": "used",
-    "price": "3,200 AED",
-    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
-  },
-  {
     "name": "iPhone 16 PRO MAX GOLD 512GB BATTERY 94%",
     "condition": "used",
-    "price": "2,350 AED",
+    "price": "3,100 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
-    "name": "iPhone 15 PRO MAX 1TB BATTERY 85%",
+    "name": "iPhone 16 PRO MAX GOLD 256GB BATTERY 88%",
     "condition": "used",
-    "price": "2,550 AED",
+    "price": "2,800 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
@@ -68,29 +62,41 @@
   {
     "name": "iPhone 15 PRO 256GB BATTERY 81%",
     "condition": "used",
-    "price": "2,350 AED",
+    "price": "2,150 AED",
+    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
+  },
+  {
+    "name": "iPhone 15 PRO 256GB BATTERY 96%",
+    "condition": "used",
+    "price": "2,050 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
     "name": "iPhone 15 PRO 256GB BATTERY 88% Zero Condition",
     "condition": "used",
-    "price": "2,400 AED",
+    "price": "2,350 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
     "name": "iPhone 15 PRO 512 GB BATTERY 80%",
     "condition": "used",
-    "price": "2,500 AED",
+    "price": "2,350 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
-    "name": "iPhone 14 PRO 256GB BATTERY 78%",
+    "name": "iPhone 14 PRO MAX GOLD 256GB BATTERY 95%",
+    "condition": "used",
+    "price": "1,700 AED",
+    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
+  },
+  {
+    "name": "iPhone 14 PRO 256GB BATTERY 100% new battery",
     "condition": "used",
     "price": "1,750 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
-    "name": "iPhone 14 PLUS 256GB BATTERY 78%",
+    "name": "iPhone 14 PLUS 256GB BATTERY 92%",
     "condition": "used",
     "price": "1,850 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
@@ -104,13 +110,7 @@
   {
     "name": "iPhone 13 PRO 256GB BATTERY 100% refurbished with box",
     "condition": "used",
-    "price": "1,850 AED",
-    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
-  },
-  {
-    "name": "iPhone 13 Mini 256GB BATTERY 79%",
-    "condition": "used",
-    "price": "1,100 AED",
+    "price": "1,650 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
@@ -138,9 +138,9 @@
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
-    "name": "Gaming ASUS LAPTOP AMD RYZEN 7 6800H RAM 16GB SSD 1TB GPU RTX 3070",
+    "name": "Gaming ASUS LAPTOP AMD RYZEN 7 6800H RAM 16GB DDR5 SSD 1TB GPU RTX 3070",
     "condition": "used",
-    "price": "3,200 AED",
+    "price": "3,100 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
@@ -158,13 +158,31 @@
   {
     "name": "MacBook AIR M5 16GB / 512GB BATTERY 100%",
     "condition": "used",
-    "price": "4,300 AED",
+    "price": "3,850 AED",
+    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
+  },
+  {
+    "name": "MacBook Neo SILVER 8GB/256GB BATTERY 100% AppleCare+ 18 Oct 2029",
+    "condition": "used",
+    "price": "2,300 AED",
+    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
+  },
+  {
+    "name": "MacBook Neo BLUE 8GB/256GB BATTERY 100%",
+    "condition": "used",
+    "price": "2,200 AED",
+    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
+  },
+  {
+    "name": "MacBook Neo PINK 8GB/256GB BATTERY 100%",
+    "condition": "used",
+    "price": "2,300 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
     "name": "MACBOOK AIR M1 2020 8GB/256GB",
     "condition": "used",
-    "price": "1,850 AED",
+    "price": "1,650 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
@@ -330,12 +348,6 @@
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
-    "name": "IPAD PRO 13inch M5 256GB BATTERY 94%",
-    "condition": "used",
-    "price": "4,500 AED",
-    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
-  },
-  {
     "name": "IPAD MINI 6 64GB",
     "condition": "used",
     "price": "1,350 AED",
@@ -351,12 +363,6 @@
     "name": "Huawei Matepad SE 8/128GB WITH BOX",
     "condition": "used",
     "price": "1,150 AED",
-    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
-  },
-  {
-    "name": "NOKIA TAB T20 32GB",
-    "condition": "used",
-    "price": "350 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {
@@ -417,12 +423,6 @@
     "name": "Gaming PC CORE i5 14th GEN RAM DDR5 16GB NVME 1TB GPU RTX 5050",
     "condition": "used",
     "price": "3,350 AED",
-    "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
-  },
-  {
-    "name": "CORE i5 14th GEN RAM DDR5 16GB NVME 1TB GPU RTX 4060",
-    "condition": "used",
-    "price": "3,150 AED",
     "reason": "Exact model/colour image not confirmed, or image below merchant minimum dimensions."
   },
   {

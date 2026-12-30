@@ -34,3 +34,14 @@ These instructions apply to the entire repository.
 
 Read and follow `copilot-instructions.md` before changing site content,
 metadata, URLs, schema, sitemap entries, or deployment behavior.
+
+## SEO reviews
+
+For a search review, read the newest dated `output/playwright/seo-handoff-*.md`,
+`output/playwright/seo-roadmap.md` and `output/playwright/seo-metrics.csv`
+when available. The 28 December 2026 handoff defines the fixed UAE seller
+queries. The 25 December handoff records the deployment and indexing requests.
+Check the actual report dates and reset inherited filters. Track Google Web,
+Google generative AI, Bing search, Bing AI citations and qualified enquiries
+separately. Keep private dashboard data and outreach notes in the ignored
+local folder. A fresh clone will need a private copy of these notes.
